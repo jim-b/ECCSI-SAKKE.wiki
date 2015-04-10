@@ -29,6 +29,48 @@ The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produc
 
 ***
 # ECCSI API
+/*******************************************************************************
+ * Create an ECCSI signature for the specified message.
+ ******************************************************************************/
+uint8_t eccsi_sign(
+    const uint8_t  *message,
+    const size_t    message_len,
+    const uint8_t  *user_id,
+    const size_t    user_id_len,
+    const uint8_t  *community,
+    const uint8_t  *j_random,
+    const size_t    j_random_len,
+    uint8_t       **signature,
+    size_t         *signature_len);
+
+/*******************************************************************************
+ * Verifies an ECCSI signature following the Actions described in section 5.2.2
+ * of RFC 6507.
+ ******************************************************************************/
+uint8_t eccsi_verify(
+    const uint8_t  *message,
+    const size_t    message_len,
+    const uint8_t  *signature,
+    const size_t    signature_len,
+    const uint8_t  *userId,
+    const size_t    userIdLength,
+    const uint8_t  *community);
+
+/*******************************************************************************
+ * Validate a received (from KMS) SSK (RFC 6507 Section 5.1.2)
+ ******************************************************************************/
+uint8_t eccsi_validateSSK(
+    const uint8_t  *user_id,
+    const size_t    user_id_len,
+    const uint8_t  *community,
+    const uint8_t  *SSK,
+    const size_t    SSK_len,
+    const uint8_t  *KPAK,
+    const size_t    KPAK_len,
+    const uint8_t  *PVT,
+    const size_t    PVT_len,
+    uint8_t       **hash,
+    size_t         *hash_len);
 ***
 # SAKKE API
 ***
