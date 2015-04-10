@@ -22,7 +22,7 @@ You can use this code for free under the Apache 2.0 License.
 ## Overview
 ***
 # Software structure
-[Code Structure]([[images/ES_CodeStructure1.png]])
+[[/ECCSI-SAKKE/images/ES_CodeStructure1.png]]
 
 ***
 # ECCSI API
