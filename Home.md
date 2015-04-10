@@ -14,6 +14,7 @@ You can use this code for free under the Apache 2.0 License.
 # Mikey Sakke
 ***
 # System view
+![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView.png)
 ***
 # Architecture
 ***
