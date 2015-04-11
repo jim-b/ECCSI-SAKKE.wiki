@@ -28,7 +28,7 @@
 [designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
 
-[building]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-building-the-library
+[building]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-building-the-project
 
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
