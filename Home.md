@@ -166,7 +166,7 @@ Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Serve
 ***
 ##6.3. Database API
 ***
-###6.3.1. Community Management Functions
+###6.3.1. Community Management
 
 ####6.3.1.1. Community Add
 Add KMS certificate data for a new KMS (community). If the kms_uri (community) name exists the storage is deleted first.
@@ -337,12 +337,12 @@ Get a CSV (Comma Separated Value) list of stored users.
 
     uint8_t *msdb_userList();
 
-####6.3.3.5. User Count
+####6.3.3.6. User Count
 Get the number of stored users.
  
     uint16_t msdb_userCount();
 
-####6.3.3.6. User Get SSK
+####6.3.3.7. User Get SSK
 Get a specified user's SSK (Secret Signing Key).
  
     short    msdb_userGetSSK(
@@ -351,7 +351,7 @@ Get a specified user's SSK (Secret Signing Key).
         const uint8_t *community,
         uint8_t       *ssk);
 
-####6.3.3.7. User Get RSK
+####6.3.3.8. User Get RSK
 Get a specified user's RSK (Receiver Secret Key).
  
     short    msdb_userGetRSK(
@@ -360,7 +360,7 @@ Get a specified user's RSK (Receiver Secret Key).
         const uint8_t *community,
         uint8_t       *rsk);
 
-####6.3.3.8. User Get Hash
+####6.3.3.9. User Get Hash
 Get a specified user's Hash.
  
     short    msdb_userGetHash(
@@ -369,7 +369,7 @@ Get a specified user's Hash.
         const uint8_t *community,
         uint8_t       *hash);
 
-####6.3.3.9. User Get PVT
+####6.3.3.10. User Get PVT
 Get a specified user's PVT (Public Validation Token).
  
     short    msdb_userGetPVT(
