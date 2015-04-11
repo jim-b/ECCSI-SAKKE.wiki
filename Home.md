@@ -282,91 +282,87 @@ Get the stored KmsDomainList for the specified community.
         const uint8_t *community,
         uint8_t       *domain_list);
 
-/******************************************************************************/
-/*                                   USER                                     */
-/******************************************************************************/
+###4.3.3. Community User Attribute Functions
 
-/*******************************************************************************
- * Add a user to the user store.
- *
- * If the user exists already that data entry is deleted first.
- ******************************************************************************/
-uint8_t msdb_userAdd(
-    const uint8_t *user_id,
-    const size_t   user_id_len,
-    const uint8_t *community,
-    const uint8_t *ssk,
-    const size_t   ssk_len,
-    const uint8_t *rsk,
-    const size_t   rsk_len,
-    const uint8_t *hash,
-    const size_t   hash_len,
-    const uint8_t *pvt,
-    const size_t   pvt_len);
+####4.3.3.1. User Add
+Add a user to the user store. If the user exists already that data entry is deleted first.
+ 
+    uint8_t msdb_userAdd(
+        const uint8_t *user_id,
+        const size_t   user_id_len,
+        const uint8_t *community,
+        const uint8_t *ssk,
+        const size_t   ssk_len,
+        const uint8_t *rsk,
+        const size_t   rsk_len,
+        const uint8_t *hash,
+        const size_t   hash_len,
+        const uint8_t *pvt,
+        const size_t   pvt_len);
 
-/*******************************************************************************
- * Check whether the specified user exists.
- ******************************************************************************/
-short    msdb_userExists(
-    const uint8_t *user,
-    const size_t   user_len,
-    const uint8_t *community);
+####4.3.3.2. User Exists
+Check whether the specified user exists.
+ 
+    short    msdb_userExists(
+        const uint8_t *user,
+        const size_t   user_len,
+        const uint8_t *community);
 
-/*******************************************************************************
- * Delete a specified user within a community.
- ******************************************************************************/
-short    msdb_userDelete(
-    const uint8_t *user,
-    const size_t   user_len,
-    const uint8_t *community);
+####4.3.3.3. User Delete
+Delete a specified user within a community.
+ 
+    short    msdb_userDelete(
+        const uint8_t *user,
+        const size_t   user_len,
+        const uint8_t *community);
 
-/*******************************************************************************
- * Delete all (purge) stored users.
- ******************************************************************************/
-short    msdb_userPurge();
+####4.3.3.4. User Purge
+Delete all (purge) stored users.
+ 
+    short    msdb_userPurge();
 
-/*******************************************************************************
- * Get a comma separated list of stored users.
- ******************************************************************************/
-uint8_t *msdb_userList();
+####4.3.3.5. User List
+Get a CSV (Comma Separated Value) list of stored users.
 
-/*******************************************************************************
- * Get the number of stored users.
- ******************************************************************************/
-uint16_t msdb_userCount();
+    uint8_t *msdb_userList();
 
-/*******************************************************************************
- * Get a specified user's SSK (Secret Signing Key).
- ******************************************************************************/
-short    msdb_userGetSSK(
-    const uint8_t *user_id,
-    const size_t   user_id_len,
-    const uint8_t *community,
-    uint8_t       *ssk);
+####4.3.3.5. User Count
+Get the number of stored users.
+ 
+    uint16_t msdb_userCount();
 
-/*******************************************************************************
- * Get a specified user's RSK (Receiver Secret Key).
- ******************************************************************************/
-short    msdb_userGetRSK(
-    const uint8_t *user_id,
-    const size_t   user_id_len,
-    const uint8_t *community,
-    uint8_t       *rsk);
+####4.3.3.6. User Get SSK
+Get a specified user's SSK (Secret Signing Key).
+ 
+    short    msdb_userGetSSK(
+        const uint8_t *user_id,
+        const size_t   user_id_len,
+        const uint8_t *community,
+        uint8_t       *ssk);
 
-/*******************************************************************************
- * Get a specified user's Hash.
- ******************************************************************************/
-short    msdb_userGetHash(
-    const uint8_t *user_id,
-    const size_t   user_id_len,
-    const uint8_t *community,
-    uint8_t       *hash);
+####4.3.3.7. User Get RSK
+Get a specified user's RSK (Receiver Secret Key).
+ 
+    short    msdb_userGetRSK(
+        const uint8_t *user_id,
+        const size_t   user_id_len,
+        const uint8_t *community,
+        uint8_t       *rsk);
 
-/*******************************************************************************
- * Get a specified user's PVT (Public Validation Token).
- ******************************************************************************/
-short    msdb_userGetPVT(
-    const uint8_t *user_id,
-    const size_t   user_id_len,
-    const uint8_t *community,
-    uint8_t       *pvt);
+####4.3.3.8. User Get Hash
+Get a specified user's Hash.
+ 
+    short    msdb_userGetHash(
+        const uint8_t *user_id,
+        const size_t   user_id_len,
+        const uint8_t *community,
+        uint8_t       *hash);
+
+####4.3.3.9. User Get PVT
+Get a specified user's PVT (Public Validation Token).
+ 
+    short    msdb_userGetPVT(
+        const uint8_t *user_id,
+        const size_t   user_id_len,
+        const uint8_t *community,
+        uint8_t       *pvt);
