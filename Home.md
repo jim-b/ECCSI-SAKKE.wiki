@@ -133,9 +133,9 @@ Validate the SSK (Secret Signing Key) provided by the KMS (Key Management Server
         size_t         *hash_len);
 ***
 ##6.2. SAKKE API
-[Create SED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed
-[Extract SSV]: https://github.com/jim-b/ECCSI-SAKKE/wiki#622-extract-shared-secret
-[Validate SSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#623-validate-rsk
+[Create SED](https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed)<br>
+[Extract SSV](https://github.com/jim-b/ECCSI-SAKKE/wiki#622-extract-shared-secret)<br>
+[Validate SSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#623-validate-rsk)<br>
 ***
 ###6.2.1. Create SED
 Create SED (Sakke Encapsulated Data) that includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
