@@ -33,4 +33,4 @@
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
 [createSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#421-create-sakke-encapsulated-data
 [extractSSV]: https://github.com/jim-b/ECCSI-SAKKE/wiki#422-extract-shared-secret
-[validateSSK]: 
+[validateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#423-validate-rsk
