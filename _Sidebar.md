@@ -9,6 +9,7 @@
   &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
 &nbsp;4. [Building][building]<br>
+  &nbsp;&nbsp;&nbsp;4.1. [Display Options][displayOptions]<br>
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
@@ -23,12 +24,15 @@
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
 [restrictionsOnUse]: https://github.com/jim-b/ECCSI-SAKKE/wiki#12-restrictions-on-use
 [otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#13-other-implementations
+
 [mikeySakke]: https://github.com/jim-b/ECCSI-SAKKE/wiki#2-mikey-sakke
+
 [architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
 [designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
 
 [building]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-building-the-project
+[displayOptions]:https://github.com/jim-b/ECCSI-SAKKE/wiki#41-display-options
 
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
