@@ -29,7 +29,7 @@
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
 [eccsiSign]: https://github.com/jim-b/ECCSI-SAKKE/wiki#411-eccsi-sign
 [eccsiVerify]: https://github.com/jim-b/ECCSI-SAKKE/wiki#412-eccsi-verify
-[validateSSK]: 
+[validateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#413-validate-ssk
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
 [createSED]: 
 [extractSSV]: 
