@@ -13,7 +13,7 @@
     4.1.2. [ECCSI Verify][eccsiVerify]<br>
     4.1.3. [Validate SSK][validateSSK]<br>
   4.2.  [SAKKE API][sakkeAPI]<br>
-    4.2.1. [Create SED (SAKKE Encapsulated Data)][createSED]<br>
+    4.2.1. [Create SAKKE Encapsulated Data][createSED]<br>
     4.2.2. [Extract SSV from SED][extractSSV]<br>
     4.2.3. [Validate SSK][validateSSK]<br>
 
@@ -31,6 +31,6 @@
 [eccsiVerify]: https://github.com/jim-b/ECCSI-SAKKE/wiki#412-eccsi-verify
 [validateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#413-validate-ssk
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
-[createSED]: 
+[createSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#421-create-sakke-encapsulated-data
 [extractSSV]: 
 [validateSSK]: 
