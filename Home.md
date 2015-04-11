@@ -85,6 +85,10 @@ This would allow people to plug various aspects of a system together as required
 ***
 # 6. APIs
 ## 6.1. ECCSI API
+[eccsiSign](https://github.com/jim-b/ECCSI-SAKKE/wiki#411-eccsi-sign)<br>
+[eccsiVerify](https://github.com/jim-b/ECCSI-SAKKE/wiki#412-eccsi-verify)<br>
+[validateSSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#413-validate-ssk)<br>
+
 ###6.1.1. ECCSI Sign 
 Create an ECCSI signature for the specified message.
 
