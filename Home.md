@@ -27,7 +27,7 @@ None that I know of; You can use this code for free following the Apache 2.0 Lic
 
 # Mikey Sakke
 ***
-# High Level System view
+# High Level System View
 The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produced _might_ be used in multiple applications. It expresses a personal opinion, I do not know that any further ideas, other than Secure Multimedia, have been, or are being, considered.
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView1.png)
