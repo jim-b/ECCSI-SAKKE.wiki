@@ -2,7 +2,7 @@
 1. [Overview][overview]
 
   1.1.  [Restrictions on use][restrictionsOnUse]
-  1.2.  [Other Implementations][otherImplementations]
+  1.2.  [Other Implementations][otherImplementations]<b>
 * [User manual][usermanual]
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
