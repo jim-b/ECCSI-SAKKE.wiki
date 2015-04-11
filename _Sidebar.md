@@ -5,6 +5,6 @@
   1.2.  [Other Implementations][otherImplementations]
 * [User manual][usermanual]
 
-[overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#overview
+[overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [restrictionsOnUse]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-restrictions-on-use
 [otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#other-implementations
