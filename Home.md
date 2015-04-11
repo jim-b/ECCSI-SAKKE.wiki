@@ -94,8 +94,8 @@ Create an ECCSI signature for the specified message.
         size_t         *signature_len);
 
 
-###4.1.2. Verify ECCSI Signature 
-following the Actions described in section 5.2.2 of RFC 6507.
+###4.1.2. ECCSI Verify
+Signature following the Actions described in section 5.2.2 of RFC 6507.
     uint8_t eccsi_verify(
         const uint8_t  *message,
         const size_t    message_len,
