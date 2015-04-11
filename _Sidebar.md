@@ -8,11 +8,11 @@
   3.1.  [Design Decisions][designDecisions]<br>
   3.2.  [Software Structure][softwareStructure]<br>
 4. [APIs][apis]<br>
-  4.1.  [ECCSI API][eccsiAPI]<br>
+  4.1. [ECCSI API][eccsiAPI]<br>
       4.1.1. [ECCSI Sign][eccsiSign]<br>
       4.1.2. [ECCSI Verify][eccsiVerify]<br>
       4.1.3. [Validate SSK][validateSSK]<br>
-  4.2.  [SAKKE API][sakkeAPI]<br>
+  4.2. [SAKKE API][sakkeAPI]<br>
       4.2.1. [Create SED][createSED]<br>
       4.2.2. [Extract Shared Secret][extractSSV]<br>
       4.2.3. [Validate SSK][validateSSK]<br>
