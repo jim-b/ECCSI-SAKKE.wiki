@@ -1,7 +1,6 @@
 # Contents
-1. [Overview][overview]
-
-  1.1.  [Restrictions on use][restrictionsOnUse]<b>
+1. [Overview][overview]<br>
+  1.1.  [Restrictions on use][restrictionsOnUse]<br>
   1.2.  [Other Implementations][otherImplementations]
 * [User manual][usermanual]
 
