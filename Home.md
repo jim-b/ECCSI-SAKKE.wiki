@@ -134,6 +134,7 @@ This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
 
 ###4.2.2. Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
 Described in Section 6.2.2 of RFC 6508.
+
     uint8_t sakke_extractSharedSecret(
         const uint8_t  *SED,
         const size_t    SEDLength,
