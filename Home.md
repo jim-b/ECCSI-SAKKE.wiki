@@ -21,10 +21,10 @@ The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produc
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView1.png)
 
-##1.2. Restrictions on use
+## 1.2. Restrictions on use
 None that I know of; You can use this code for free following the Apache 2.0 License. 
 
-##1.3. Other implementations
+## 1.3. Other implementations
 There was an existing PoC (Proof of Concept) implementations which was invaluable to me in developing this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
 
 I have recently heard of another implementation [Secure Chorus](https://bitbucket.org/securechorus). I do not know for sure if this is the product of the Secure Chorus Group _per se_. Also, I have not checked it out to have a look as I've been to busy doing this.
@@ -40,7 +40,7 @@ If you know of any other freely implementations please let me know and I'll add 
 # 3. Architecture
 ***
 ## 3.1. Design Decisions
-As you can see in the Software Structure section below [] I decided to abstract out a couple of pieces of the functionality that really should be written by whomever is looking to use this project as part of a solution. This is because there may be certain requirements, policies, or, procedures which the finished product must comply with.
+As you can see in the Software Structure section [below](https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure) I decided to abstract out a couple of pieces of the functionality that really should be written by whomever is looking to use this project as part of a solution. This is because there may be certain requirements, policies, or, procedures which the finished product must comply with.
 
 * An abstraction from the core ECCSI/ SAKKE cryptography of PRNG (Pseudo Random Number Generator). 
  Different organizations may have different requirements and policies with respect to PRNG. Abstracting this functionality, so that values are passed into the core ECCSI/SAKKE crypto allows developers to implement their own schemes, but leave the ECCSI/ SAKKE core untouched. Additionally, it makes easier to plug in ‘known values’ to test expected results (like those in the RFCs).
