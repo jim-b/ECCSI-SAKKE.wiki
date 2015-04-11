@@ -1,6 +1,6 @@
 # ECCSI-SAKKE
 ***
-#Project Overview
+#1. Project overview
 This work was a personal project to try and understand how the cryptography, often referred to as Mikey Sakke,  described in RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and (parts of) [6509](https://tools.ietf.org/html/rfc6509) worked. I had a few personal goals for this development:
 
 * Produce a simple (as possible), easy to build, 'C' implementation using OpenSSL for the maths.
@@ -13,7 +13,10 @@ This work was a personal project to try and understand how the cryptography, oft
 
   Additionally, this goal set sensible bounds for this project; As an individual I could not possibly hope to implement this Cryptography and a secure media application (possibly on several platforms) and a Key Management mechanism (e.g. KMS) within the timescale available to me whilst I took a break (~2-3 months). 
 
-##Other implementations
+##1.1. Restrictions on use
+None that I know of; You can use this code for free following the Apache 2.0 License. 
+
+##1.2. Other implementations
 There was an existing PoC (Proof of Concept) implementations which was invaluable to me in this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
 
 I have recently heard of another implementation [Secure Chorus](https://bitbucket.org/securechorus). I do not know for sure if this is the product of the Secure Chorus Group _per se_. Also, I have not checked it out to have a look as I've been to busy doing this.
@@ -22,29 +25,27 @@ If you're investigating Mikey Sakke you might want to have a look at either or b
 
 If you know of any other freely implementations please let me know and I'll add them here (see Contact Details below).
 
-##Restrictions
-None that I know of; You can use this code for free following the Apache 2.0 License. 
-
-# Mikey Sakke
+# 2. Mikey Sakke
 ***
-# High Level System View
+# 3. High Level System View
 The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produced _might_ be used in multiple applications. It expresses a personal opinion, I do not know that any further ideas, other than Secure Multimedia, have been, or are being, considered.
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView1.png)
 ***
-# Architecture
+# 4. Architecture
 ***
-## Decisions
+## 4.1. Decisions
 ***
-## Overview
+## 4.2. Overview
 ***
-## Software structure
+## 4.3. Software structure
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_CodeStructure1.png)
 
 ***
-# ECCSI API
-####Create an ECCSI signature for the specified message.
+# 5. APIs
+## 5.1. ECCSI API
+###5.1.1. Create an ECCSI signature for the specified message.
 
     uint8_t eccsi_sign(
         const uint8_t  *message,
@@ -58,66 +59,63 @@ The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produc
         size_t         *signature_len);
 
 
-####Verifies an ECCSI signature following the Actions described in section 5.2.2 of RFC 6507.
-```
-uint8_t eccsi_verify(
-    const uint8_t  *message,
-    const size_t    message_len,
-    const uint8_t  *signature,
-    const size_t    signature_len,
-    const uint8_t  *userId,
-    const size_t    userIdLength,
-    const uint8_t  *community);
-```
+###5.1.2. Verifies an ECCSI signature following the Actions described in section 5.2.2 of RFC 6507.
+    uint8_t eccsi_verify(
+        const uint8_t  *message,
+        const size_t    message_len,
+        const uint8_t  *signature,
+        const size_t    signature_len,
+        const uint8_t  *userId,
+        const size_t    userIdLength,
+        const uint8_t  *community);
 
-####Validate a received (from KMS) SSK (RFC 6507 Section 5.1.2)
-```
-uint8_t eccsi_validateSSK(
-    const uint8_t  *user_id,
-    const size_t    user_id_len,
-    const uint8_t  *community,
-    const uint8_t  *SSK,
-    const size_t    SSK_len,
-    const uint8_t  *KPAK,
-    const size_t    KPAK_len,
-    const uint8_t  *PVT,
-    const size_t    PVT_len,
-    uint8_t       **hash,
-    size_t         *hash_len);
-```
-***
-# SAKKE API
 
-####Create SAKKE encapsulated data. This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
-```
-uint8_t sakke_generateSakkeEncapsulatedData(
-    uint8_t       **encapsulated_data,
-    size_t         *encapsulated_data_len,
-    const uint8_t  *user_id,
-    const size_t    user_id_len,
-    const uint8_t  *community,
-    const uint8_t  *ssv,
-    const size_t    ssv_len);
-```
-####Extract SSV (Shared Secret Value) from SED( Sakke Encapsulated Data). Described in Section 6.2.2 of RFC 6508.
-```
-uint8_t sakke_extractSharedSecret(
-    const uint8_t  *SED,
-    const size_t    SEDLength,
-    const uint8_t  *userId,
-    const size_t    userIdLength,
-    const uint8_t  *community,
-    uint8_t        **ssv,
-    size_t          *ssvLength);
-```
-####Validates the RSK provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
-```
-uint8_t sakke_validateRSK(
-    const uint8_t *user_id,
-    const size_t   user_id_len,
-    const uint8_t *community,
-    const uint8_t *RSK,
-    const size_t   RSK_len);
-```
+###5.1.3. Validate a received (from KMS) SSK (RFC 6507 Section 5.1.2)
+    uint8_t eccsi_validateSSK(
+        const uint8_t  *user_id,
+        const size_t    user_id_len,
+        const uint8_t  *community,
+        const uint8_t  *SSK,
+        const size_t    SSK_len,
+        const uint8_t  *KPAK,
+        const size_t    KPAK_len,
+        const uint8_t  *PVT,
+        const size_t    PVT_len,
+        uint8_t       **hash,
+        size_t         *hash_len);
 ***
-# Database API
+##5.2. SAKKE API
+
+###5.2.1. Create SAKKE encapsulated data
+This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
+
+    uint8_t sakke_generateSakkeEncapsulatedData(
+        uint8_t       **encapsulated_data,
+        size_t         *encapsulated_data_len,
+        const uint8_t  *user_id,
+        const size_t    user_id_len,
+        const uint8_t  *community,
+        const uint8_t  *ssv,
+        const size_t    ssv_len);
+
+###5.2.2. Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
+Described in Section 6.2.2 of RFC 6508.
+    uint8_t sakke_extractSharedSecret(
+        const uint8_t  *SED,
+        const size_t    SEDLength,
+        const uint8_t  *userId,
+        const size_t    userIdLength,
+        const uint8_t  *community,
+        uint8_t        **ssv,
+        size_t          *ssvLength);
+
+###5.2.3. Validates the RSK provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
+    uint8_t sakke_validateRSK(
+        const uint8_t *user_id,
+        const size_t   user_id_len,
+        const uint8_t *community,
+        const uint8_t *RSK,
+        const size_t   RSK_len);
+
+***
+##5.3. Database API
