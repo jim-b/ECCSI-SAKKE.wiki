@@ -123,7 +123,7 @@ a received (from KMS) SSK (RFC 6507 Section 5.1.2)
 ***
 ##4.2. SAKKE API
 ***
-###4.2.1. Create SAKKE Encapsulated Data
+###4.2.1. Create SED
 This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
 
     uint8_t sakke_generateSakkeEncapsulatedData(
