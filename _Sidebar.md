@@ -9,7 +9,13 @@
   3.2.  [Software Structure][softwareStructure]<br>
 4. [APIs][apis]<br>
   4.1.  [ECCSI API][eccsiAPI]<br>
+    4.1.1. [Create ECCSI signature][createECCSISignature]<br>
+    4.1.2. [Verify ECCSI signature][verifyECCSISignature]<br>
+    4.1.3. [Validate SSK][validateSSK]<br>
   4.2.  [SAKKE API][sakkeAPI]<br>
+    4.2.1. [Create SED (SAKKE Encapsulated Data)][createSED]<br>
+    4.2.2. [Extract SSV from SED][extractSSV]<br>
+    4.2.3. [Validate SSK][validateSSK]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -21,4 +27,10 @@
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
+[createECCSISignature]: 
+[verifyECCSISignature]: 
+[validateSSK]: 
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
+[createSED]: 
+[extractSSV]: 
+[validateSSK]: 
