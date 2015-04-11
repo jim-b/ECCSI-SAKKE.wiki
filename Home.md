@@ -217,6 +217,7 @@ Get the stored version for the specified community.
 
 ####4.3.2.2. Community Get Cert URI
 Get the stored CertUri for the specified community.
+
     short msdb_communityGetCertUri(
         const uint8_t *community,
         uint8_t       *cert_uri);
@@ -230,6 +231,7 @@ Get the stored KmUri for the specified community.
 
 ####4.3.2.4. Community Get Issuer
 Get the stored Issuer for the specified community.
+
     short msdb_communityGetIssuer(
         const uint8_t *community,
         uint8_t       *issuer);
@@ -257,6 +259,7 @@ Get the stored Revoked indicator for the specified community.
 
 ####4.3.2.8. Community Get User ID Format
 Get the stored UserIdFormat for the specified community.
+
     short msdb_communityGetUserIDFormat(
         const uint8_t *community,
         uint8_t       *user_id_format);
