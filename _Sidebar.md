@@ -21,7 +21,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [Extract Shared Secret][extractSSV]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [Validate SSK][validateSSK]<br>
   &nbsp;&nbsp;&nbsp;6.3. [Database API][]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1.1. [Community Add][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1.2. [Community Exists][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1.3. [Community Delete][]<br>
