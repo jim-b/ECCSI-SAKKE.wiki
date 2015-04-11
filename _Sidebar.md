@@ -4,13 +4,13 @@
   &nbsp;&nbsp;&nbsp;1.1. [High Level System View][highLevelSystemView]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.3. [Other Implementations][otherImplementations]<br>
-***
+
 &nbsp;2. [Mikey Sakke][mikeySakke]<br>
-***
+
 &nbsp;3. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
-***
+
 &nbsp;4. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;4.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.1. [ECCSI Sign][eccsiSign]<br>
