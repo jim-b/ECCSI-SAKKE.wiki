@@ -31,6 +31,6 @@
 [eccsiVerify]: https://github.com/jim-b/ECCSI-SAKKE/wiki#412-eccsi-verify
 [validateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#413-validate-ssk
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
-[createSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#421-create-sakke-encapsulated-data
+[createSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#421-create-sed
 [extractSSV]: https://github.com/jim-b/ECCSI-SAKKE/wiki#422-extract-shared-secret
 [validateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#423-validate-rsk
