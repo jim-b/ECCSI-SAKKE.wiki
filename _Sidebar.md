@@ -10,7 +10,7 @@
 4. [APIs][apis]<br>
   4.1.  [ECCSI API][eccsiAPI]<br>
     4.1.1. [ECCSI Sign][eccsiSign]<br>
-    4.1.2. [Verify ECCSI signature][verifyECCSISignature]<br>
+    4.1.2. [ECCSI Verify][eccsiVerify]<br>
     4.1.3. [Validate SSK][validateSSK]<br>
   4.2.  [SAKKE API][sakkeAPI]<br>
     4.2.1. [Create SED (SAKKE Encapsulated Data)][createSED]<br>
@@ -28,7 +28,7 @@
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
 [eccsiSign]: https://github.com/jim-b/ECCSI-SAKKE/wiki#411-eccsi-sign
-[verifyECCSISignature]: 
+[eccsiVerify]: https://github.com/jim-b/ECCSI-SAKKE/wiki#412-eccsi-verify
 [validateSSK]: 
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
 [createSED]: 
