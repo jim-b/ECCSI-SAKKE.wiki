@@ -49,14 +49,31 @@ As you can see in the Software Structure section below [] I decided to abstract 
 Different implementations may have different requirements for the Database technologies to be used (e.g. SQL, LDAP etc). Additionally, key material distribution is (currently) presumed to come from a KMS, but this is __not set in stone__ and _may_ not be suitable for some future uses. There could be a variety of mechanisms e.g. NFC, SD card, Yubikey or some other secure key storage mechanism. Implementing these storage mechanisms in line with a clear API (such as that provided) would mean no changes are required to the ECCSI/SAKKE core code, it remains untouched, and works independently of the back end storage mechanism implemented.
 
 You will find __demo__ code implementing this functionality in the appropriately named __4u2change__ directory.
+***
+## 3.2. Software structure
+The diagram below show structure of the ECCSI/ SAKKE Crypto library code constructed using the white boxes. The dark boxes indicate code that application developers would implement themselves, even though example/ demo code exists.
 
-***
-## 3.2. Overview
-***
-## 3.3. Software structure
+The __Main box__ is the demo _application_, this would be rewritten for whatever application is being implemented, it may (as an example) include additional code for creating/ sending and receiving/ handling, Mikey messages for Secure Multimedia session. 
+
+The __Random box__ implements a simple _PRNG_ (Pseudo Random Number Generator), application developers may (and probably would) have their own requirements, policies and procedures for producing PRN (Pseudo Random Number) values. 
+
+The __MS DB box__ implements a _Database_ as a simple flat file storage mechanism for Mikey-Sakke Key Mat. Application developers may have preferences for any one of a plethora of back-end database implementations. As long as these comply with the specification of __MS DB API__ it _should_ all still work.
+
+__Personal comment__
+  It would be __really nice__ if people writing these Applications, _PRNGs_ or _Databases_ gave some consideration to giving these back to the community as plugins e.g. 
+Here's an SQL or LDAP implementation of the ECCSI/ SAKKE _MS DB_ compliant to the ECCSI/SAKKE library MS DB API, 
+or,
+Here's PRNG that conforms to standard __X__ for use with the ECCSI/ SAKKE crypto library.*
+or even, 
+Here a simple Voice/EMAIL/SSH _Application_ using the ECCSI/ SAKKE crypto library. 
+
+This would allow people to plug various aspects of a system together as required and maybe lead to faster take up/ adoption and a richer set of inter operating services based on Mikey-Sakke.
+
+*I accept there may be some difficulty with specific PRNG implementations.
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_CodeStructure1.png)
-
+***
+## 3.2. Directory/ File Layout
 ***
 # 4. APIs
 ## 4.1. ECCSI API
