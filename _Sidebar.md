@@ -1,12 +1,16 @@
 # Contents
+***
 &nbsp;1. [Overview][overview]<br>
   &nbsp;&nbsp;1.1. [High Level System View][highLevelSystemView]<br>
   &nbsp;&nbsp;1.2. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;1.3. [Other Implementations][otherImplementations]<br>
+***
 2. [Mikey Sakke][mikeySakke]<br>
+***
 3. [Architecture][architecture]<br>
   &nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
   &nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
+***
 4. [APIs][apis]<br>
   &nbsp;&nbsp;4.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;4.1.1. [ECCSI Sign][eccsiSign]<br>
