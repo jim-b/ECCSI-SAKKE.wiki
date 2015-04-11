@@ -79,7 +79,8 @@ This would allow people to plug various aspects of a system together as required
 ***
 # 4. APIs
 ## 4.1. ECCSI API
-###4.1.1. Create an ECCSI signature for the specified message.
+###4.1.1. ECCSI Sign 
+Create an ECCSI signature for the specified message.
 
     uint8_t eccsi_sign(
         const uint8_t  *message,
@@ -93,7 +94,8 @@ This would allow people to plug various aspects of a system together as required
         size_t         *signature_len);
 
 
-###4.1.2. Verifies an ECCSI signature following the Actions described in section 5.2.2 of RFC 6507.
+###4.1.2. Verify ECCSI Signature 
+following the Actions described in section 5.2.2 of RFC 6507.
     uint8_t eccsi_verify(
         const uint8_t  *message,
         const size_t    message_len,
@@ -104,7 +106,8 @@ This would allow people to plug various aspects of a system together as required
         const uint8_t  *community);
 
 
-###4.1.3. Validate a received (from KMS) SSK (RFC 6507 Section 5.1.2)
+###4.1.3. Validate SSK
+a received (from KMS) SSK (RFC 6507 Section 5.1.2)
     uint8_t eccsi_validateSSK(
         const uint8_t  *user_id,
         const size_t    user_id_len,
@@ -120,7 +123,7 @@ This would allow people to plug various aspects of a system together as required
 ***
 ##4.2. SAKKE API
 ***
-###4.2.1. Create SAKKE encapsulated data
+###4.2.1. Create SAKKE Encapsulated Data
 This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
 
     uint8_t sakke_generateSakkeEncapsulatedData(
@@ -132,7 +135,8 @@ This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
         const uint8_t  *ssv,
         const size_t    ssv_len);
 
-###4.2.2. Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
+###4.2.2. Extract Shared Secret 
+SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
 Described in Section 6.2.2 of RFC 6508.
 
     uint8_t sakke_extractSharedSecret(
@@ -144,7 +148,8 @@ Described in Section 6.2.2 of RFC 6508.
         uint8_t        **ssv,
         size_t          *ssvLength);
 
-###4.2.3. Validates the RSK provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
+###4.2.3. Validates RSK 
+Provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
     uint8_t sakke_validateRSK(
         const uint8_t *user_id,
         const size_t   user_id_len,
