@@ -10,6 +10,7 @@
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
 &nbsp;4. [Building][building]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Display Options][displayOptions]<br>
+&nbsp;5. [Doxygen][doxygen]<br>
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
@@ -33,6 +34,8 @@
 
 [building]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-building-the-project
 [displayOptions]:https://github.com/jim-b/ECCSI-SAKKE/wiki#41-display-options
+
+[doxygen]: https://github.com/jim-b/ECCSI-SAKKE/wiki#5-doxygen
 
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
