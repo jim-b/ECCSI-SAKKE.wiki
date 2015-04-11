@@ -18,7 +18,7 @@ There was an existing PoC (Proof of Concept) implementations which was invaluabl
 
 I have recently heard of another implementation [Secure Chorus](https://bitbucket.org/securechorus). I do not know for sure if this is the product of the Secure Chorus Group _per se_. Also, I have not checked it out to have a look as I've been to busy doing this.
 
-If you're investigating Mikey Sakke you might want to have a look at either or both of these two as well (or others, if you can find them) and decide, with respect to what you are trying to achieve, what works for you. The other two look to me like they are trying to provide a more complete solution, whereas this project solely concerns itself with the core ECCSI/ SAKKE crypto i.e. no peer interaction with Mikey, or, KMS interaction using the Secure Chorus specifcations.
+If you're investigating Mikey Sakke you might want to have a look at either or both of these two as well (or others, if you can find them) and decide, with respect to what you are trying to achieve, what works for you. The other two look to me like they are trying to provide a more complete solution, whereas this project solely concerns itself with the core ECCSI/ SAKKE crypto i.e. no peer interaction with Mikey, or, KMS interaction using the Secure Chorus specifcations. Pick what's right for you.
 
 If you know of any other freely implementations please let me know and I'll add them here (see Contact Details below).
 
