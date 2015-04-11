@@ -183,17 +183,6 @@ Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Serve
 [Community List](https://github.com/jim-b/ECCSI-SAKKE/wiki#6315-community-list)<br>
 [Community Count](https://github.com/jim-b/ECCSI-SAKKE/wiki#6316-community-count)<br>
 [Community List Version](https://github.com/jim-b/ECCSI-SAKKE/wiki#6317-community-list-version)<br>
-[Community Get Cert URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6321-community-get-cert-uri)<br>
-[Community Get KMS URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6322-community-get-kms-uri)<br>
-[Community Get Issuer](https://github.com/jim-b/ECCSI-SAKKE/wiki#6323-community-get-issuer)<br>
-[Community Get Issuers](https://github.com/jim-b/ECCSI-SAKKE/wiki#6324-community-get-issuer)<br>
-[Community Get Valid From](https://github.com/jim-b/ECCSI-SAKKE/wiki#6325-community-get-valid-from)<br>
-[Community Get Valid To](https://github.com/jim-b/ECCSI-SAKKE/wiki#6326-community-get-valid-to)<br>
-[Community Get Revoked](https://github.com/jim-b/ECCSI-SAKKE/wiki#6327-community-get-revoked)<br>
-[Community Get User ID Format](https://github.com/jim-b/ECCSI-SAKKE/wiki#6328-community-get-user-id-format)<br>
-[Community Get Pub Auth Enc Key](https://github.com/jim-b/ECCSI-SAKKE/wiki#6329-community-get-pub-enc-key)<br>
-[Community Get Pub Auth Key](https://github.com/jim-b/ECCSI-SAKKE/wiki#63210-community-get-pub-auth-key)<br>
-[Community Get KMS Domain List](https://github.com/jim-b/ECCSI-SAKKE/wiki#63211-community-get-kms-domain-list)<br>
 
 ####6.3.1.1. Community Add
 Add KMS certificate data for a new KMS (community). If the kms_uri (community) name exists the storage is deleted first.
@@ -242,6 +231,18 @@ The number of stored communities.
 
 ###6.3.2. Community Get Attribute Functions
 Retrieve stored Secure Chorus attributes.
+
+[Community Get Cert URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6321-community-get-cert-uri)<br>
+[Community Get KMS URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6322-community-get-kms-uri)<br>
+[Community Get Issuer](https://github.com/jim-b/ECCSI-SAKKE/wiki#6323-community-get-issuer)<br>
+[Community Get Issuers](https://github.com/jim-b/ECCSI-SAKKE/wiki#6324-community-get-issuer)<br>
+[Community Get Valid From](https://github.com/jim-b/ECCSI-SAKKE/wiki#6325-community-get-valid-from)<br>
+[Community Get Valid To](https://github.com/jim-b/ECCSI-SAKKE/wiki#6326-community-get-valid-to)<br>
+[Community Get Revoked](https://github.com/jim-b/ECCSI-SAKKE/wiki#6327-community-get-revoked)<br>
+[Community Get User ID Format](https://github.com/jim-b/ECCSI-SAKKE/wiki#6328-community-get-user-id-format)<br>
+[Community Get Pub Auth Enc Key](https://github.com/jim-b/ECCSI-SAKKE/wiki#6329-community-get-pub-enc-key)<br>
+[Community Get Pub Auth Key](https://github.com/jim-b/ECCSI-SAKKE/wiki#63210-community-get-pub-auth-key)<br>
+[Community Get KMS Domain List](https://github.com/jim-b/ECCSI-SAKKE/wiki#63211-community-get-kms-domain-list)<br>
 
 ####6.3.2.1. Community Get Version
 Get the stored version for the specified community. 
