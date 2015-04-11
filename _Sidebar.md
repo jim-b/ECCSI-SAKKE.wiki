@@ -9,6 +9,7 @@
   3.2.  [Software Structure][softwareStructure]<br>
 4. [APIs][apis]<br>
   4.1.  [ECCSI API][eccsiAPI]<br>
+  4.2.  [SAKKE API][sakkeAPI]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -20,3 +21,4 @@
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
+[sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
