@@ -148,7 +148,7 @@ Described in Section 6.2.2 of RFC 6508.
         uint8_t        **ssv,
         size_t          *ssvLength);
 
-###4.2.3. Validates RSK 
+###4.2.3. Validate RSK 
 Provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
     uint8_t sakke_validateRSK(
         const uint8_t *user_id,
