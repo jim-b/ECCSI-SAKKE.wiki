@@ -7,6 +7,7 @@
 3. [Architecture][architecture]<br>
   3.1.  [Design Decisions][designDecisions]<br>
   3.2.  [Software Structure][softwareStructure]<br>
+3. [APIs][apis]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -16,3 +17,4 @@
 [architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
 [designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
+[apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
