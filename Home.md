@@ -182,6 +182,7 @@ Add KMS certificate data for a new KMS (community). If the kms_uri (community) n
 
 ####4.3.1.2. Community Exists
 Check whether the specified community exists.
+
     short    msdb_communityExists(
         const uint8_t *community);
 
@@ -193,6 +194,7 @@ Delete specified community.
 
 ####4.3.1.4. Community Purge
 Delete all (purge) stored communities.
+
     short    msdb_communityPurge();
 
 ####4.3.1.5. Community List
