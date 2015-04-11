@@ -1,8 +1,10 @@
 # Contents
-1. [Overview][Overview]
+1. [Overview][overview]
 
-  1.1.  [Other Implementations][OtherImplementations]
+  1.1.  [Restrictions on use][https://github.com/jim-b/ECCSI-SAKKE/wiki#11-restrictions-on-use]
+  1.2.  [Other Implementations][otherImplementations]
 * [User manual][usermanual]
 
-[Overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#overview
-[OtherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#other-implementations
+[overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#overview
+[restrictionsOnUse]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-restrictions-on-use
+[otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#other-implementations
