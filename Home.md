@@ -78,7 +78,7 @@ This would allow people to plug various aspects of a system together as required
 ## 3.3. Directory/ File Layout
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_DirectoryHierachy.png)
 ***
-# 4. Building the library
+# 4. Building the project
 ## 4.1. Display options
 ***
 # 5. Doxygen
