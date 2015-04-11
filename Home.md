@@ -93,9 +93,9 @@ Create an ECCSI signature for the specified message.
         uint8_t       **signature,
         size_t         *signature_len);
 
-
 ###4.1.2. ECCSI Verify
-Signature following the Actions described in section 5.2.2 of RFC 6507.
+Verify a signature following the actions described in section 5.2.2 of RFC 6507.
+
     uint8_t eccsi_verify(
         const uint8_t  *message,
         const size_t    message_len,
@@ -105,9 +105,9 @@ Signature following the Actions described in section 5.2.2 of RFC 6507.
         const size_t    userIdLength,
         const uint8_t  *community);
 
-
 ###4.1.3. Validate SSK
-a received (from KMS) SSK (RFC 6507 Section 5.1.2)
+Validate the SSK (Secret Signing Key) provided by the KMS (Key Management Server) for use by this user. See Section 6.1.2 (para 2) of RFC6508.
+
     uint8_t eccsi_validateSSK(
         const uint8_t  *user_id,
         const size_t    user_id_len,
@@ -124,7 +124,7 @@ a received (from KMS) SSK (RFC 6507 Section 5.1.2)
 ##4.2. SAKKE API
 ***
 ###4.2.1. Create SED
-This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
+Create SED (Sakke Encapsulated Data) that includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
 
     uint8_t sakke_generateSakkeEncapsulatedData(
         uint8_t       **encapsulated_data,
@@ -136,8 +136,7 @@ This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
         const size_t    ssv_len);
 
 ###4.2.2. Extract Shared Secret 
-SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
-Described in Section 6.2.2 of RFC 6508.
+Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). Described in Section 6.2.2 of RFC 6508.
 
     uint8_t sakke_extractSharedSecret(
         const uint8_t  *SED,
@@ -149,7 +148,7 @@ Described in Section 6.2.2 of RFC 6508.
         size_t          *ssvLength);
 
 ###4.2.3. Validate RSK 
-Validate the RSK provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
+Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Server) for use by this user. See Section 6.1.2 (para 2) of RFC6508.
 
     uint8_t sakke_validateRSK(
         const uint8_t *user_id,
