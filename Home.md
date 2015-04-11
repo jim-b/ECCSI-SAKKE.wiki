@@ -16,10 +16,15 @@ This work was a personal project to try and understand how the cryptography, oft
 
   Additionally, this goal set sensible bounds for this project; As an individual I could not possibly hope to implement this Cryptography and a secure media application (possibly on several platforms) and a Key Management mechanism (e.g. KMS) within the timescale available to me whilst I took a break (~2-3 months). 
 
-##1.1. Restrictions on use
+##1.1. High Level System View
+The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produced _might_ be used in multiple applications. It expresses a personal opinion, I do not know for sure that any further uses, other than Secure Multimedia, have been, or are being, considered.
+
+![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView1.png)
+
+##1.2. Restrictions on use
 None that I know of; You can use this code for free following the Apache 2.0 License. 
 
-##1.2. Other implementations
+##1.3. Other implementations
 There was an existing PoC (Proof of Concept) implementations which was invaluable to me in this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
 
 I have recently heard of another implementation [Secure Chorus](https://bitbucket.org/securechorus). I do not know for sure if this is the product of the Secure Chorus Group _per se_. Also, I have not checked it out to have a look as I've been to busy doing this.
@@ -30,14 +35,11 @@ If you know of any other freely implementations please let me know and I'll add 
 ***
 # 2. Mikey Sakke
 ***
-# 3. High Level System View
-The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produced _might_ be used in multiple applications. It expresses a personal opinion, I do not know that any further ideas, other than Secure Multimedia, have been, or are being, considered.
 
-![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView1.png)
 ***
-# 4. Architecture
+# 3. Architecture
 ***
-## 4.1. Design Decisions
+## 3.1. Design Decisions
 As you can see in the Software Structure section below [] I decided to abstract out a couple of pieces of the functionality that really should be written by whomever is looking to use this project as part of a solution. This is because there may be certain requirements, policies, or, procedures which the finished product must comply with.
 
 * An abstraction from the core ECCSI/ SAKKE cryptography of PRNG (Pseudo Random Number Generator). 
@@ -49,16 +51,16 @@ Different implementations may have different requirements for the Database techn
 You will find __demo__ code implementing this functionality in the appropriately named __4u2change__ directory.
 
 ***
-## 4.2. Overview
+## 3.2. Overview
 ***
-## 4.3. Software structure
+## 3.3. Software structure
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_CodeStructure1.png)
 
 ***
-# 5. APIs
-## 5.1. ECCSI API
-###5.1.1. Create an ECCSI signature for the specified message.
+# 4. APIs
+## 4.1. ECCSI API
+###4.1.1. Create an ECCSI signature for the specified message.
 
     uint8_t eccsi_sign(
         const uint8_t  *message,
@@ -72,7 +74,7 @@ You will find __demo__ code implementing this functionality in the appropriately
         size_t         *signature_len);
 
 
-###5.1.2. Verifies an ECCSI signature following the Actions described in section 5.2.2 of RFC 6507.
+###4.1.2. Verifies an ECCSI signature following the Actions described in section 5.2.2 of RFC 6507.
     uint8_t eccsi_verify(
         const uint8_t  *message,
         const size_t    message_len,
@@ -83,7 +85,7 @@ You will find __demo__ code implementing this functionality in the appropriately
         const uint8_t  *community);
 
 
-###5.1.3. Validate a received (from KMS) SSK (RFC 6507 Section 5.1.2)
+###4.1.3. Validate a received (from KMS) SSK (RFC 6507 Section 5.1.2)
     uint8_t eccsi_validateSSK(
         const uint8_t  *user_id,
         const size_t    user_id_len,
@@ -97,9 +99,9 @@ You will find __demo__ code implementing this functionality in the appropriately
         uint8_t       **hash,
         size_t         *hash_len);
 ***
-##5.2. SAKKE API
+##4.2. SAKKE API
 ***
-###5.2.1. Create SAKKE encapsulated data
+###4.2.1. Create SAKKE encapsulated data
 This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
 
     uint8_t sakke_generateSakkeEncapsulatedData(
@@ -111,7 +113,7 @@ This includes SSV (Shared Secret Value). Described in RFC6508 Section 6.2.1.
         const uint8_t  *ssv,
         const size_t    ssv_len);
 
-###5.2.2. Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
+###4.2.2. Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). 
 Described in Section 6.2.2 of RFC 6508.
     uint8_t sakke_extractSharedSecret(
         const uint8_t  *SED,
@@ -122,7 +124,7 @@ Described in Section 6.2.2 of RFC 6508.
         uint8_t        **ssv,
         size_t          *ssvLength);
 
-###5.2.3. Validates the RSK provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
+###4.2.3. Validates the RSK provided by the KMS for use by this user. See Section 6.1.2 (para 2) of RFC6508.
     uint8_t sakke_validateRSK(
         const uint8_t *user_id,
         const size_t   user_id_len,
@@ -131,4 +133,4 @@ Described in Section 6.2.2 of RFC 6508.
         const size_t   RSK_len);
 
 ***
-##5.3. Database API
+##4.3. Database API
