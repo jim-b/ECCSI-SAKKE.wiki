@@ -4,6 +4,7 @@
   1.2.  [Restrictions on use][restrictionsOnUse]<br>
   1.3.  [Other Implementations][otherImplementations]<br>
 2. [Mikey Sakke][mikeySakke]<br>
+3. [Architecture][architecture]<br>
 
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
@@ -11,3 +12,4 @@
 [restrictionsOnUse]: https://github.com/jim-b/ECCSI-SAKKE/wiki#12-restrictions-on-use
 [otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#13-other-implementations
 [mikeySakke]: https://github.com/jim-b/ECCSI-SAKKE/wiki#2-mikey-sakke
+[architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
