@@ -1,25 +1,30 @@
 # Contents
+
 ***
+
 &nbsp;1. [Overview][overview]<br>
-  &nbsp;&nbsp;1.1. [High Level System View][highLevelSystemView]<br>
-  &nbsp;&nbsp;1.2. [Restrictions on use][restrictionsOnUse]<br>
-  &nbsp;&nbsp;1.3. [Other Implementations][otherImplementations]<br>
+  &nbsp;&nbsp;&nbsp;1.1. [High Level System View][highLevelSystemView]<br>
+  &nbsp;&nbsp;&nbsp;1.2. [Restrictions on use][restrictionsOnUse]<br>
+  &nbsp;&nbsp;&nbsp;1.3. [Other Implementations][otherImplementations]<br>
+
 ***
-2. [Mikey Sakke][mikeySakke]<br>
+&nbsp;2. [Mikey Sakke][mikeySakke]<br>
+
 ***
-3. [Architecture][architecture]<br>
-  &nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
-  &nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
+&nbsp;3. [Architecture][architecture]<br>
+  &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
+  &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
+
 ***
-4. [APIs][apis]<br>
-  &nbsp;&nbsp;4.1. [ECCSI API][eccsiAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;4.1.1. [ECCSI Sign][eccsiSign]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;4.1.2. [ECCSI Verify][eccsiVerify]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;4.1.3. [Validate SSK][validateSSK]<br>
-  &nbsp;&nbsp;4.2. [SAKKE API][sakkeAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;4.2.1. [Create SED][createSED]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;4.2.2. [Extract Shared Secret][extractSSV]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;4.2.3. [Validate SSK][validateSSK]<br>
+&nbsp;4. [APIs][apis]<br>
+  &nbsp;&nbsp;&nbsp;4.1. [ECCSI API][eccsiAPI]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.1. [ECCSI Sign][eccsiSign]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.2. [ECCSI Verify][eccsiVerify]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.3. [Validate SSK][validateSSK]<br>
+  &nbsp;&nbsp;&nbsp;4.2. [SAKKE API][sakkeAPI]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1. [Create SED][createSED]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.2. [Extract Shared Secret][extractSSV]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.3. [Validate SSK][validateSSK]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
