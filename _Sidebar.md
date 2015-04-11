@@ -13,13 +13,7 @@
 &nbsp;5. [Doxygen][doxygen]<br>
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [ECCSI Verify][eccsiVerify]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Validate SSK][validateSSK]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.1. [Create SED][createSED]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [Extract Shared Secret][extractSSV]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [Validate SSK][validateSSK]<br>
   &nbsp;&nbsp;&nbsp;6.3. [Database API][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1.1. [Community Add][]<br>
