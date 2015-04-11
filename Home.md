@@ -34,7 +34,17 @@ The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produc
 ***
 # 4. Architecture
 ***
-## 4.1. Decisions
+## 4.1. Design Decisions
+As you can see in the Software Structure section below [] I decided to abstract out a couple of pieces of the functionality that really should be written by whomever is looking to use this project as part of a solution. This is because there may be certain requirements, policies, or, procedures which the finished product must comply with.
+
+* An abstraction from the core ECCSI/ SAKKE cryptography of PRNG (Pseudo Random Number Generator). 
+ Different organizations may have different requirements and policies with respect to PRNG. Abstracting this functionality, so that values are passed into the core ECCSI/SAKKE crypto allows developers to implement their own schemes, but leave the ECCSI/ SAKKE core untouched. Additionally, it makes easier to plug in ‘known values’ to test expected results (like those in the RFCs).
+
+* An abstraction of the key material data storage.
+Different implementations may have different requirements for the Database technologies to be used (e.g. SQL, LDAP etc). Additionally, key material distribution is (currently) presumed to come from a KMS, but this is __not set in stone__ and _may_ not be suitable for some future uses. There could be a variety of mechanisms e.g. NFC, SD card, Yubikey or some other secure key storage mechanism. Implementing these storage mechanisms in line with a clear API (such as that provided) would mean no changes are required to the ECCSI/SAKKE core code, it remains untouched, and works independently of the back end storage mechanism implemented.
+
+You will find __demo__ code implementing this functionality in the appropriately named __4u2change__ directory.
+
 ***
 ## 4.2. Overview
 ***
