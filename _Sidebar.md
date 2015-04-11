@@ -1,4 +1,4 @@
 # Contents
-* [Home][home]
+* [Overview][Overview]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
