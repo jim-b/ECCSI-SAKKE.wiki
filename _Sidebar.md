@@ -5,7 +5,7 @@
   1.3.  [Other Implementations][otherImplementations]<br>
 2. [Mikey Sakke][mikeySakke]<br>
 3. [Architecture][architecture]<br>
-
+  3.1.  [Design Decisions][designDecisions]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -13,3 +13,4 @@
 [otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#13-other-implementations
 [mikeySakke]: https://github.com/jim-b/ECCSI-SAKKE/wiki#2-mikey-sakke
 [architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
+[designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
