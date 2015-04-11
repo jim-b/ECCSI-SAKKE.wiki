@@ -8,15 +8,16 @@
 &nbsp;3. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
-&nbsp;4. [APIs][apis]<br>
-  &nbsp;&nbsp;&nbsp;4.1. [ECCSI API][eccsiAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.1. [ECCSI Sign][eccsiSign]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.2. [ECCSI Verify][eccsiVerify]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.3. [Validate SSK][validateSSK]<br>
-  &nbsp;&nbsp;&nbsp;4.2. [SAKKE API][sakkeAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1. [Create SED][createSED]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.2. [Extract Shared Secret][extractSSV]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.3. [Validate SSK][validateSSK]<br>
+&nbsp;4. [Building][building]<br>
+&nbsp;6. [APIs][apis]<br>
+  &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [ECCSI Verify][eccsiVerify]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Validate SSK][validateSSK]<br>
+  &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.1. [Create SED][createSED]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [Extract Shared Secret][extractSSV]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [Validate SSK][validateSSK]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -26,6 +27,9 @@
 [architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
 [designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
+
+[building]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-building-the-library
+
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
 [eccsiSign]: https://github.com/jim-b/ECCSI-SAKKE/wiki#411-eccsi-sign
