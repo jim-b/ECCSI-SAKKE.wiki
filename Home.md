@@ -75,7 +75,7 @@ This would allow people to plug various aspects of a system together as required
 *Obviously, there may be some difficulty with specific PRNG implementations, but just asking that you consider it.
 
 ***
-## 3.2. Directory/ File Layout
+## 3.3. Directory/ File Layout
 ***
 # 4. APIs
 ## 4.1. ECCSI API
