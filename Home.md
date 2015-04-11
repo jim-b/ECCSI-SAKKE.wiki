@@ -175,7 +175,7 @@ Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Serve
 ***
 ##6.3. Database API
 ***
-###6.3.1. Community Management
+###6.3.1. Community Management Functions
 [Community Add](https://github.com/jim-b/ECCSI-SAKKE/wiki#6311-community-add)<br>
 [Community Exists](https://github.com/jim-b/ECCSI-SAKKE/wiki#6312-community-exists)<br>
 [Community Delete](https://github.com/jim-b/ECCSI-SAKKE/wiki#6313-community-delete)<br>
@@ -229,7 +229,7 @@ The number of stored communities.
 
     uint16_t msdb_communityCount();
 
-###6.3.2. Community Get Attribute Functions
+###6.3.2. Community Get Functions
 Retrieve stored Secure Chorus attributes.
 
 [Community Get Cert URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6321-community-get-cert-uri)<br>
@@ -321,7 +321,7 @@ Get the stored KmsDomainList for the specified community.
         const uint8_t *community,
         uint8_t       *domain_list);
 
-###6.3.3. Community User Attribute Functions
+###6.3.3. Community Management Functions
 
 ####6.3.3.1. User Add
 Add a user to the user store. If the user exists already that data entry is deleted first.
@@ -370,7 +370,9 @@ Get the number of stored users.
  
     uint16_t msdb_userCount();
 
-####6.3.3.7. User Get SSK
+###6.3.4. Community Get Functions
+
+####6.3.4.1. User Get SSK
 Get a specified user's SSK (Secret Signing Key).
  
     short    msdb_userGetSSK(
@@ -379,7 +381,7 @@ Get a specified user's SSK (Secret Signing Key).
         const uint8_t *community,
         uint8_t       *ssk);
 
-####6.3.3.8. User Get RSK
+####6.3.4.2. User Get RSK
 Get a specified user's RSK (Receiver Secret Key).
  
     short    msdb_userGetRSK(
@@ -388,7 +390,7 @@ Get a specified user's RSK (Receiver Secret Key).
         const uint8_t *community,
         uint8_t       *rsk);
 
-####6.3.3.9. User Get Hash
+####6.3.4.3. User Get Hash
 Get a specified user's Hash.
  
     short    msdb_userGetHash(
@@ -397,7 +399,7 @@ Get a specified user's Hash.
         const uint8_t *community,
         uint8_t       *hash);
 
-####6.3.3.10. User Get PVT
+####6.3.4.4. User Get PVT
 Get a specified user's PVT (Public Validation Token).
  
     short    msdb_userGetPVT(
