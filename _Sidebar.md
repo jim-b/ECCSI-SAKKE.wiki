@@ -18,7 +18,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [ECCSI Validate SSK][eccsiValidateSSK]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.1. [SAKKE Create SED][sakkeCreateSED]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [SAKKE Create SED][sakkeCreateSED]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [SAKKE Extract Shared Secret][sakkeExtractSharedSecret]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [SAKKE Create SED][sakkeCreateSED]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
@@ -49,6 +49,7 @@
 
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
 [sakkeCreateSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed
+[sakkeExtractSharedSecret]: https://github.com/jim-b/ECCSI-SAKKE/wiki#622-extract-shared-secret
 
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
 [communityManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
