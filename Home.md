@@ -43,8 +43,8 @@ As well as the RFCs detailed above, there are some wiki Pages:
 
 Is that all too confusing? Has your brain seeped out through your ears in a desperate attempt to escape from the maths? Fear not, most of it is probably only understandable to a few people, and I'm not only of them either... instead I give you a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE) explaining why this is actually _interesting_, and with no maths.
 
-__Thoughts on security__
- Now, this has been a fun project to do, but it would be remiss of me not to raise the thing that has got me scratching my head, and it is this:
+__Thoughts on security__<br>
+Now, this has been a fun project to do, but it would be remiss of me not to raise the thing that has got me scratching my head, and it is this:
 
 * I can see all the benefits and the potential uses going forward.
 * I can see the benefit of community based (managed) encryption with Key escrow.
