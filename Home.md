@@ -48,9 +48,7 @@ __Thoughts on security__
 Now, this has been a fun project to do, but it would be remiss of me not to raise the thing that's got me scratching my head, and it's this:
 
 * I can see all the benefits and the potential uses going forward.
-
 * I can see the benefit of community based (managed) encryption with key escrow.
-
 * I can see that people need _signing_ and _encryption_ and that in some cases the ability for authorized authority access to this encrypted material would be beneficial.
 
  Examples: 
