@@ -41,7 +41,24 @@ As well as the RFCs detailed above, there are some wiki Pages:
   * [ID based encryption](http://en.wikipedia.org/wiki/ID-based_encryption)
   * [Sakke](http://en.wikipedia.org/wiki/Sakai%E2%80%93Kasahara_scheme)
 
-Is that all too confusing? Has your brain seeped out through your ears in a desperate attempt to escape from the maths? Fear not, most of it is probably only understandable to a few people, and I'm not only of them either... instead I give you a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE) explaining why this is actually _interesting_, with no maths.
+Is that all too confusing? Has your brain seeped out through your ears in a desperate attempt to escape from the maths? Fear not, most of it is probably only understandable to a few people, and I'm not only of them either... instead I give you a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE) explaining why this is actually _interesting_, and with no maths.
+
+__Thoughts on security__
+
+Now, this has been a fun project to do, but, the thing that's got me scratching my head is this:
+
+* I can see all the benefits and the potential uses going forward.
+* I can the benefit of community based (managed) encryption with key escrow.
+* I can that people need _signing_ and _encryption_ and that in some cases the ability for authorized authorities to access this encrypted material would be beneficial.
+
+ Examples: 
+
+ Trading teams, you need encrypted communications (possibly aggressive competition is the threat), but the ability to access those communications for Regulatory enforcement. 
+
+ Secure calls and texts for subscribers of an Telecoms Operator (possible Tabloid intrusion, or, hackers using fake Base stations is the threat), but  Law Enforcement requires access via legal frameworks such as RIPA or CALEA.
+
+However, 
+
 
 ***
 # 3. Architecture
