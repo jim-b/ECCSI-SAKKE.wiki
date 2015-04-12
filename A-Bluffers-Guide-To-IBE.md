@@ -15,3 +15,5 @@ Wouldn't it be cool if you could stop others looking at your communications i.e.
  To achieve this Mikey-Sakke includes a date element in the identity (month/ year) after which new Key Material must be acquired.
 
 So, with these consideration in mind, what do we have:
+
+![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_Communities1.png)
