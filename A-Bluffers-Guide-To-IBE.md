@@ -16,4 +16,10 @@ Wouldn't it be cool if you could stop others looking at your communications i.e.
 
 So, with these consideration in mind, what do we have:
 
+
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_Communities1.png)
+
+
+User Identifiers now have additional __date__ and __community__ elements (Date + TelephoneNumber + Community), and, a KMS provides Key Material for these date/user/community identifiers. A user can exist in more that one community, __but__ the identifier that will be used will change (because the community has changed).
+
+Now, with the caveat that you trust the operator of the KMS, Mikey Sakke RFCs
