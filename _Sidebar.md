@@ -39,5 +39,5 @@
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
-[communityManagementFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management-functions
+[communityManagementFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
 [communityGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#632-community-get-functions
