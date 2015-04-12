@@ -144,9 +144,9 @@ Next, open your web browser (on the same machine) and open file:
 # 6. APIs
 There are three groups of data access APIs 
 
-* https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api
-* https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
-* https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-databse-api
+* [ECCSI API](https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api)
+* [SAKKE API](https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api)
+* [MS Database API](https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api)
 
 ## 6.1. ECCSI API
 
