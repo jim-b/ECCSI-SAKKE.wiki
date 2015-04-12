@@ -164,9 +164,15 @@ Next, open your web browser (on the same machine) and open file:
 # 6. APIs
 There are three groups of data access APIs:
 
-* [ECCSI API](https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api) ECCSI functions for Signing/ Verifying
-* [SAKKE API](https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api) SAKKE functions for Encryption/ Decryption
-* [MS Database API](https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api) MS Database Functions for storing/ retrieving Mikey-Sakke community and user data.
+* [ECCSI API](https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api) 
+
+  ECCSI functions for Signing/ Verifying
+* [SAKKE API](https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api)
+
+  SAKKE functions for Encryption/ Decryption
+* [MS Database API](https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api) 
+
+  MS Database Functions for storing/ retrieving Mikey-Sakke community and user data.
 
 ## 6.1. ECCSI API
 
@@ -259,6 +265,8 @@ Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Serve
 
 ***
 ##6.3. MS Database API
+These are the functions you will need to reproduce if you write your own Database storage mechanism.
+
 ***
 ###6.3.1. Community Management
 [6.3.1.1. Community Add](https://github.com/jim-b/ECCSI-SAKKE/wiki#6311-community-add)<br>
