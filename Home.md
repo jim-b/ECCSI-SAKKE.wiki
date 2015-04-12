@@ -90,7 +90,7 @@ Building on Linux. Development machine was CentOS 6.
 
 After cloning the repository, the make script needs to be executable, so:
 
-        chmod 775 make
+    chmod 775 make
 
 Then to make, run the simple make script:
 
