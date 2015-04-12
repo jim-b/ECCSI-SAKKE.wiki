@@ -180,7 +180,7 @@ Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Serve
         const size_t   RSK_len);
 
 ***
-##6.3. Database API
+##6.3. MS Database API
 ***
 ###6.3.1. Community Management Functions
 [Community Add](https://github.com/jim-b/ECCSI-SAKKE/wiki#6311-community-add)<br>
