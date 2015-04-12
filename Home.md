@@ -45,7 +45,7 @@ Is that all too confusing? Has your brain seeped out through your ears in a desp
 
 __Thoughts on security__
 
-Now, this has been a fun project to do, but, the thing that's got me scratching my head is this:
+Now, this has been a fun project to do, but it would be remiss of me not to raise the thing that's got me scratching my head, and it's this:
 
 * I can see all the benefits and the potential uses going forward.
 
@@ -59,8 +59,11 @@ Now, this has been a fun project to do, but, the thing that's got me scratching 
 
  Secure calls and texts for subscribers of an Telecoms Operator (possible Tabloid intrusion, or, hackers using fake Base Stations is the threat), but Law Enforcement requires access via legal frameworks such as RIPA or CALEA.
 
-However, 
+However, I find myself asking (maybe I'm being a bit too paranoid) but why would a Government body sponsor such a mechanism? I can see the argument that they could obtain Court orders to get access to the Owner/ Operator of a KMS (Key Management System) and thereby Decrypt communications if they needed to. 
 
+But, and it's a big but, this scenario is __highly unlikely__ to be the case __all__ the time; __Anyone__ could take Open Source work _like this_ based on Open Standards as it is, and use it for bad things; In short, any of the [Four Horsemen of the Infocalypse](http://en.wikipedia.org/wiki/Four_Horsemen_of_the_Infocalypse)/ any Tom, Dick or Hajji could use it. If these (genuinely bad) people are running their own KMS outside of judicial control of a concerned Government how does that help anyone, least of all the sponsor? 
+
+If you follow this train of thought and perhaps accept, or at least recognize, that (targeted) interception (with proper accountable judicial oversight) is required for the security of all (I know it's a __big__ debate given recent events, one that I do not want to get into), you start to wonder if there isn't some inherent vulnerability, perhaps in selected curves, in order to access these same communications in ways other than access to the KMS Key Mat. However, I really don't know, and, to be frank, I'm not particularly sure I should care other than raising it; It was a interesting project and security is all about assessing perceived vs actual risk and that will be done by anyone using Mikey-Sakke.
 
 ***
 # 3. Architecture
