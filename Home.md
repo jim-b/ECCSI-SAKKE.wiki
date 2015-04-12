@@ -405,7 +405,7 @@ Get the stored PubAuthKey (KPAK) for the specified community.
         const uint8_t *community,
         uint8_t       *KPAK);
 
-####6.3.2.11. Community Get KMS Domain
+####6.3.2.11. Community Get KMS Domain List
 Get the stored KmsDomainList for the specified community.
  
     short msdb_communityGetKmsDomainList(
