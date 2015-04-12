@@ -13,6 +13,9 @@
 &nbsp;5. [Doxygen][doxygen]<br>
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [Community Management][communityManagement]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [Community Management][communityManagement]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
