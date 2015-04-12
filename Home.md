@@ -143,6 +143,10 @@ Next, open your web browser (on the same machine) and open file:
 
 ***
 # 6. APIs
+The software version can be retrieved using a call to:
+
+    char *softwareVersion(void)
+
 There are three groups of data access APIs:
 
 * [ECCSI API](https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api)<br>
