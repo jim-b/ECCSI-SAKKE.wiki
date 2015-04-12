@@ -16,8 +16,8 @@
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;6.3. [Database API][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management Functions][communityManagement]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management Functions][]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][communityGetFunctions]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management Functions][userManagementFunctions]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][]<br>
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -35,7 +35,7 @@
 
 [doxygen]: https://github.com/jim-b/ECCSI-SAKKE/wiki#5-doxygen
 
-[apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-apis
-[eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#41-eccsi-api
-
-[sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#42-sakke-api
+[apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#6-apis
+[eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api
+[sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
+[communityGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#632-community-get-functions
