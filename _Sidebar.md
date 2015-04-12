@@ -17,6 +17,9 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [ECCSI Verify][eccsiVerify]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [ECCSI Validate SSK][eccsiValidateSSK]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.1. [SAKKE Create SED][sakkeCreateSED]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [SAKKE Create SED][sakkeCreateSED]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [SAKKE Create SED][sakkeCreateSED]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][communityGetFunctions]<br>
@@ -45,6 +48,8 @@
 [eccsiValidateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#613-validate-ssk
 
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
+[sakkeCreateSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed
+
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
 [communityManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
 [communityGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#632-community-get-functions
