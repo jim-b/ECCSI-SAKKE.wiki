@@ -42,4 +42,4 @@
 [communityManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
 [communityGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#632-community-get-functions
 [userManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#633-user-management
-[userGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#632-user-get-functions
+[userGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#634-user-get-functions
