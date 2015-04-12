@@ -115,6 +115,11 @@ Then to make, run the simple make script:
 
     ./make
 
+
+In order to run the demo program you will need to make the libraries location accessible. The easiest way to do this on linux systems is to add the libraries location to LD_LIBRART_PATH as follows:
+
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:./lib
+
 To run the program:
 
     ./es-demo-1
