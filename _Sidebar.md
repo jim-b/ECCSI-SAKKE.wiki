@@ -19,7 +19,7 @@
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.1. [SAKKE Create SED][sakkeCreateSED]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. [SAKKE Extract SSV][sakkeExtractSSV]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [SAKKE Create SED][sakkeCreateSED]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2.3. [SAKKE Validate RSK][sakkeValidateRSK]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][communityGetFunctions]<br>
@@ -50,6 +50,7 @@
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
 [sakkeCreateSED]: https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed
 [sakkeExtractSSV]: https://github.com/jim-b/ECCSI-SAKKE/wiki#622-extract-ssv
+[sakkeValidateRSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#623-validate-rsk
 
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
 [communityManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
