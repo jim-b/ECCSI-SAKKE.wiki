@@ -22,4 +22,11 @@ So, with these consideration in mind, what do we have:
 
 User Identifiers now have additional __date__ and __community__ elements (Date + TelephoneNumber + Community), and, a KMS provides Key Material for these date/user/community identifiers. A user can exist in more that one community, __but__ the identifier that will be used will change (because the community has changed).
 
-Now, with the caveat that you trust the operator of the KMS, Mikey Sakke RFCs
+Now, __with the caveat that you trust the operator of the KMS__, Mikey Sakke RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and [6509](https://tools.ietf.org/html/rfc6509) describe mechanism by which users (within a specific community) can:
+
+1. Sign messages, indicated they are the originator of the message.
+2. Verify that a user was the signatory of a message.
+3. Encrypt a message for another (specified) user within the community.
+4. Decrypt a message from another user within the community (if it was encrypted for the decrypting user).
+
+The _cool_ thing is that users (within a community) can do these things without ever having a previous interaction (for, say Key Material exchange) with another party within the same community. For example, you can have an encrypted call with someone (within the same community) who you may have never spoken to before.    
