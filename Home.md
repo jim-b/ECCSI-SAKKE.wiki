@@ -58,7 +58,7 @@ Now, this has been a fun project to do, but it would be remiss of me not to rais
 
 However, I find myself asking (I accept I may be being a bit too paranoid) why would a Government body sponsor such a mechanism? I can see the argument that they could obtain Court orders to get access to the Owner/ Operator of a KMS (Key Management System) and thereby Decrypt communications if they needed to. 
 
-But, and it is a big but, this scenario is __highly unlikely__ to be the case __all__ the time; __Anyone__ could take Open Source work _like this_ based on Open Standards as it is, and use it for bad things; In short, any of the [Four Horsemen of the Infocalypse](http://en.wikipedia.org/wiki/Four_Horsemen_of_the_Infocalypse) or Tom, Dick or Hajji could use it. If these (genuinely bad) people are running their own KMS outside of judicial control of a concerned Government how does that help anyone, least of all the sponsor? 
+But, and it is a big but, this scenario is __highly unlikely__ to be the case __all__ the time; __Anyone__ could take Open Source work _like this_ based on Open Standards as it is, and use it for bad things; In short, any of the [Four Horsemen of the Infocalypse](http://en.wikipedia.org/wiki/Four_Horsemen_of_the_Infocalypse) could also use it. If these (genuinely bad) people are running their own KMS outside of judicial control of a concerned Government how does that help anyone, least of all the sponsor? 
 
 If you follow this train of thought and perhaps accept, or at least recognize, that (targeted) interception (with proper accountable judicial oversight) is required for the security of all (I know it's a __big__ debate given recent events, one that I do not want to get into), you start to wonder if perhaps there isn't some inherent vulnerability, maybe in selected curves, in order to access these same communications in ways other than access to the KMS Key Mat. However, I really don't know, and, to be frank, I'm not particularly sure I should care other than raising it; It was a interesting project and security is all about assessing perceived vs actual risk and that will be done by anyone using Mikey-Sakke.
 
@@ -133,7 +133,7 @@ from:
 
     src/utils/log.h
 
-As is indicated in the previous [Directory/ File Layout](https://github.com/jim-b/ECCSI-SAKKE/wiki#33-directory-file-layout) section, _community_ and _user_ information is stored in a directory name _storage_. If you want have these files stored in another directory, you should modify:
+As is indicated in the previous [Directory/ File Layout](https://github.com/jim-b/ECCSI-SAKKE/wiki#33-directory-file-layout) section, _community_ and _user_ information is stored in a directory name _storage_. If you want to have these files stored in another directory, you should modify:
 
     STORAGE_ROOT 
 
