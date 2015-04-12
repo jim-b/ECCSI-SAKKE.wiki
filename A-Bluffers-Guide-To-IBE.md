@@ -1,4 +1,4 @@
-_light hearted, mildly amusing overview for polite conversation at dinner parties_
+_light hearted overview for polite conversation at dinner parties_
 
 IBE just means Identity Based Encryption. Mikey-Sakke is one such IBE mechanism. Yeah, but what does that mean? Well, we all have loads of identifying information, telephone numbers, email addresses, health number, login credentials to various things, NI (National Insurance)/ SSN (Social Security) etc etc. So, let's just look at telephone numbers (which is really the intended first use of Mikey-Sakke) and discount the others for some future time/ research project. 
 
