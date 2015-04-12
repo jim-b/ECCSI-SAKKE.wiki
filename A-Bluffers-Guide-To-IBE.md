@@ -22,7 +22,7 @@ So, with these consideration in mind, what do we have:
 
 User Identifiers now have additional __date__ and __community__ elements (Date + TelephoneNumber + Community), and, a KMS provides Key Material for these date/user/community identifiers. A user can exist in more that one community, __but__ the identifier that will be used will change (because the community has changed).
 
-Now, __with the caveat that you trust the operator of the KMS__, Mikey Sakke RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and [6509](https://tools.ietf.org/html/rfc6509) describe mechanism by which users (within a specific community) can:
+Now, __with the caveat that you trust the operator of the KMS__, the Mikey Sakke RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and [6509](https://tools.ietf.org/html/rfc6509) describe mechanisms by which users (within a specific community) can:
 
 1. Sign messages, indicated they are the originator of the message.
 2. Verify that a user was the signatory of a message.
