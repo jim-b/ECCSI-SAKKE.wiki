@@ -48,14 +48,16 @@ __Thoughts on security__
 Now, this has been a fun project to do, but, the thing that's got me scratching my head is this:
 
 * I can see all the benefits and the potential uses going forward.
+
 * I can the benefit of community based (managed) encryption with key escrow.
-* I can that people need _signing_ and _encryption_ and that in some cases the ability for authorized authorities to access this encrypted material would be beneficial.
+
+* I can that people need _signing_ and _encryption_ and that in some cases the ability for authorized authority access to this encrypted material would be beneficial.
 
  Examples: 
 
  Trading teams, you need encrypted communications (possibly aggressive competition is the threat), but the ability to access those communications for Regulatory enforcement. 
 
- Secure calls and texts for subscribers of an Telecoms Operator (possible Tabloid intrusion, or, hackers using fake Base stations is the threat), but  Law Enforcement requires access via legal frameworks such as RIPA or CALEA.
+ Secure calls and texts for subscribers of an Telecoms Operator (possible Tabloid intrusion, or, hackers using fake Base Stations is the threat), but Law Enforcement requires access via legal frameworks such as RIPA or CALEA.
 
 However, 
 
