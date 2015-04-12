@@ -40,8 +40,7 @@ There's some wiki Pages:
   * [ID based encryption](http://en.wikipedia.org/wiki/ID-based_encryption)
   * [Sakke](http://en.wikipedia.org/wiki/Sakai%E2%80%93Kasahara_scheme)
 
-Has your brain has seeped out through your ears in a desperate dash to shield your eyes? Mine did. Fear not, I give you...
-
+Has your brain has seeped out through your ears in a desperate dash to shield your eyes? Mine did. Fear not, I give you... a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE)
 
 ***
 # 3. Architecture
