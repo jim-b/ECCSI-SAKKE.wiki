@@ -14,7 +14,7 @@
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [Community Management][communityManagement]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [ECCSI Verify][eccsiVerify]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
@@ -41,6 +41,8 @@
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#6-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api
 [eccsiSign]: https://github.com/jim-b/ECCSI-SAKKE/wiki#611-eccsi-sign
+[eccsiVerify]: https://github.com/jim-b/ECCSI-SAKKE/wiki#612-eccsi-verify
+
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
 [communityManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
