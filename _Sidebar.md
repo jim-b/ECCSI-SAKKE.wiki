@@ -15,9 +15,9 @@
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management Functions][communityManagementFunctions]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagementFunctions]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][communityGetFunctions]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management Functions][userManagementFunctions]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management][userManagementFunctions]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][]<br>
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
