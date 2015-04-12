@@ -33,14 +33,15 @@ If you're investigating Mikey Sakke you might want to have a look at either or b
 
 If you know of any other freely implementations please let me know and I'll add them here (see Contact Details below).
 ***
-# 2. Mikey Sakke
+# 2. Mikey Sakke Overview
 ***
-There's some wiki Pages:
+As well as the RFCs detailed above, there are some wiki Pages:
+
   * [ID based cryptography](http://en.wikipedia.org/wiki/ID-based_cryptography)
   * [ID based encryption](http://en.wikipedia.org/wiki/ID-based_encryption)
   * [Sakke](http://en.wikipedia.org/wiki/Sakai%E2%80%93Kasahara_scheme)
 
-Has your brain has seeped out through your ears in a desperate dash to shield your eyes? Mine did. Fear not, I give you... a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE).
+Has your brain has seeped out through your ears in a desperate scramble to shield your eyes from the maths? Fear not, I give you... a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE) explaining why this is _interesting_, with no maths.
 
 ***
 # 3. Architecture
