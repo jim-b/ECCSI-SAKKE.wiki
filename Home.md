@@ -35,6 +35,26 @@ If you know of any other freely implementations please let me know and I'll add 
 ***
 # 2. Mikey Sakke
 ***
+There's some wiki Pages:
+  * [ID based cryptography](http://en.wikipedia.org/wiki/ID-based_cryptography)
+  * [ID based encryption](http://en.wikipedia.org/wiki/ID-based_encryption)
+  * [Sakke](http://en.wikipedia.org/wiki/Sakai%E2%80%93Kasahara_scheme)
+
+Has your brain has seeped out through your ears in a desperate dash to shield your eyes? Mine did. 
+
+Fear not, I give you...
+
+__A bluffers guide to to Mikey Sakke__ 
+
+_light hearted, maybe mildly amusing_
+
+Mikey-Sakke is an IBE mechanism, which just means Identity Based Encryption. Yeah, but what does that mean? Well, we all have loads of identifying information, telephone numbers, email addresses, health number, login credentials to various things, NI (National Insurance)/ SSN (Social Security) etc etc. So, let's just look at telephone numbers (which is really the intended first use of Mikey-Sakke) and discount the others for some future time/ research project. 
+
+Wouldn't it be cool if you could encrypt your telephone calls (and in future your emails etc etc) and _all_ you needed to do that, was your identity and that of the person you're calling?
+
+Well you can't! It's a bit more complicated than that, but not much.
+
+Well assume you and I are part of some group 
 
 ***
 # 3. Architecture
