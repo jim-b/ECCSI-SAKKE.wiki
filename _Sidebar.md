@@ -13,7 +13,7 @@
 &nbsp;5. [Doxygen][doxygen]<br>
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [Community Management][communityManagement]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Community Management][communityManagement]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
@@ -40,6 +40,7 @@
 
 [apis]: https://github.com/jim-b/ECCSI-SAKKE/wiki#6-apis
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api
+[eccsiSign]: https://github.com/jim-b/ECCSI-SAKKE/wiki#611-eccsi-sign
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
 [communityManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#631-community-management
