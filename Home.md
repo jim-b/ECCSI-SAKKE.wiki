@@ -182,7 +182,7 @@ Validate the RSK (Receiver Secret Key) provided by the KMS (Key Management Serve
 ***
 ##6.3. MS Database API
 ***
-###6.3.1. Community Management Functions
+###6.3.1. Community Management
 [Community Add](https://github.com/jim-b/ECCSI-SAKKE/wiki#6311-community-add)<br>
 [Community Exists](https://github.com/jim-b/ECCSI-SAKKE/wiki#6312-community-exists)<br>
 [Community Delete](https://github.com/jim-b/ECCSI-SAKKE/wiki#6313-community-delete)<br>
@@ -328,7 +328,7 @@ Get the stored KmsDomainList for the specified community.
         const uint8_t *community,
         uint8_t       *domain_list);
 
-###6.3.3. User Management Functions
+###6.3.3. User Management
 
 ####6.3.3.1. User Add
 Add a user to the user store. If the user exists already that data entry is deleted first.
