@@ -69,7 +69,7 @@ The __MS DB box__ implements a _Database_ as a simple flat file storage mechanis
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_CodeStructure1.png)
 
 __Personal comment__<br>
-It would be __really nice__ if people writing these Applications, _PRNGs_ or _Databases_ gave some consideration to giving these back to the community as plugins e.g. 
+It would be __nice__ if people writing these Applications, _PRNGs_ or _Databases_ gave some consideration to giving these back to the community as _plugins_ e.g. 
 
 - Here's an SQL or LDAP implementation of the ECCSI/ SAKKE _MS DB_ compliant to the ECCSI/SAKKE library MS DB API. <br>
 or,
@@ -86,6 +86,20 @@ This would allow people to plug various aspects of a system together as required
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_DirectoryHierachy.png)
 ***
 # 4. Building the project
+Building on Linux. Development machine was CentOS 6.
+
+After cloning the repository, the make script needs to be executable, so:
+
+        chmod 775 make
+
+Then to make, run the simple make script:
+
+    ./make
+
+To run the program:
+
+    .es-demo-1
+
 ## 4.1. Display options
 ***
 # 5. Doxygen
