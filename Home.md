@@ -125,6 +125,19 @@ To run the program:
     ./es-demo-1
 
 ## 4.1. Display options
+The demo program by default displays lots of DEBUG information, that links out to the relevant RFCs. If you want to turn this debug off you should comment out the following line:
+
+    #define ES_OUTPUT_DEBUG
+
+from 
+    src/utils/log.h
+
+As is indicated in the previous "Directory/ File Layout" section, _community_ and _user_ information is stored in a directory name _storage_. If you want have these files stored in another directory, you should modify:
+
+    STORAGE_ROOT 
+
+in 
+    inc/globals.h
 ***
 # 5. Doxygen
 There is some limited doxygen documentation in the project. To access this you need to install doxygen.
