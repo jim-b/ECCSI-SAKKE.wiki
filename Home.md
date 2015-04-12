@@ -75,9 +75,9 @@ It would be __nice__ if people writing these Applications, _PRNGs_ or _Databases
 or,
 - Here's PRNG that conforms to standard __X__ for use with the ECCSI/ SAKKE crypto library.*<br>
 or, 
-- Here a simple Voice/EMAIL/SSH _Application_ using the ECCSI/ SAKKE crypto library.<br> 
+- Here's a simple Voice/ EMAIL /SSH _Application_ using the ECCSI/ SAKKE crypto library.<br> 
 
-This would allow people to plug various aspects of a system together as required and maybe lead to faster take up/ adoption and a richer set of inter operating services based on Mikey-Sakke.
+This would allow people to plug various aspects of a system together as required and maybe lead to faster take up/ adoption and a richer set of inter-operating services based on Mikey-Sakke.
 
 *Obviously, there may be some difficulty with specific PRNG implementations, but just asking that you consider it.
 
