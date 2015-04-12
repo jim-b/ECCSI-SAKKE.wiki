@@ -144,9 +144,9 @@ Next, open your web browser (on the same machine) and open file:
 # 6. APIs
 ## 6.1. ECCSI API
 
-[ECCSI Sign](https://github.com/jim-b/ECCSI-SAKKE/wiki#611-eccsi-sign)<br>
-[ECCSI Verify](https://github.com/jim-b/ECCSI-SAKKE/wiki#612-eccsi-verify)<br>
-[Validate SSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#613-validate-ssk)<br>
+    [6.1.1. ECCSI Sign](https://github.com/jim-b/ECCSI-SAKKE/wiki#611-eccsi-sign)<br>
+    [6.1.2. ECCSI Verify](https://github.com/jim-b/ECCSI-SAKKE/wiki#612-eccsi-verify)<br>
+    [6.1.3. Validate SSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#613-validate-ssk)<br>
 
 ###6.1.1. ECCSI Sign 
 Create an ECCSI signature for the specified message.
@@ -191,9 +191,10 @@ Validate the SSK (Secret Signing Key) provided by the KMS (Key Management Server
         size_t         *hash_len);
 ***
 ##6.2. SAKKE API
-[Create SED](https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed)<br>
-[Extract SSV](https://github.com/jim-b/ECCSI-SAKKE/wiki#622-extract-shared-secret)<br>
-[Validate SSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#623-validate-rsk)<br>
+
+    [6.2.1. Create SED](https://github.com/jim-b/ECCSI-SAKKE/wiki#621-create-sed)<br>
+    [6.2.2. Extract SSV](https://github.com/jim-b/ECCSI-SAKKE/wiki#622-extract-shared-secret)<br>
+    [6.2.3. Validate SSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#623-validate-rsk)<br>
 
 ***
 ###6.2.1. Create SED
