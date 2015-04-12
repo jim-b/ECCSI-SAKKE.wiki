@@ -59,7 +59,7 @@ Now, this has been a fun project to do, but it would be remiss of me not to rais
 
  Secure calls and texts for subscribers of an Telecoms Operator (possible Tabloid intrusion, or, hackers using fake Base Stations is the threat), but Law Enforcement requires access via legal frameworks such as RIPA or CALEA.
 
-However, I find myself asking (maybe I'm being a bit too paranoid) but why would a Government body sponsor such a mechanism? I can see the argument that they could obtain Court orders to get access to the Owner/ Operator of a KMS (Key Management System) and thereby Decrypt communications if they needed to. 
+However, I find myself asking (maybe I'm being a bit too paranoid) why would a Government body sponsor such a mechanism? I can see the argument that they could obtain Court orders to get access to the Owner/ Operator of a KMS (Key Management System) and thereby Decrypt communications if they needed to. 
 
 But, and it's a big but, this scenario is __highly unlikely__ to be the case __all__ the time; __Anyone__ could take Open Source work _like this_ based on Open Standards as it is, and use it for bad things; In short, any of the [Four Horsemen of the Infocalypse](http://en.wikipedia.org/wiki/Four_Horsemen_of_the_Infocalypse)/ any Tom, Dick or Hajji could use it. If these (genuinely bad) people are running their own KMS outside of judicial control of a concerned Government how does that help anyone, least of all the sponsor? 
 
