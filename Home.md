@@ -321,7 +321,7 @@ Get the stored KmsDomainList for the specified community.
         const uint8_t *community,
         uint8_t       *domain_list);
 
-###6.3.3. Community Management Functions
+###6.3.3. User Management Functions
 
 ####6.3.3.1. User Add
 Add a user to the user store. If the user exists already that data entry is deleted first.
@@ -370,7 +370,7 @@ Get the number of stored users.
  
     uint16_t msdb_userCount();
 
-###6.3.4. Community Get Functions
+###6.3.4. User Get Functions
 
 ####6.3.4.1. User Get SSK
 Get a specified user's SSK (Secret Signing Key).
