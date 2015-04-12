@@ -29,4 +29,4 @@ Now, __with the caveat that you trust the operator of the KMS__, the Mikey Sakke
 3. Encrypt a message for another (specified) user within the community.
 4. Decrypt a message from another user within the community (if it was encrypted for the decrypting user).
 
-The _cool_ thing is that users (within a community) can do these things without ever having a previous interaction (for, say Key Material exchange) with another party within the same community. For example, you can have an encrypted call with someone (within the same community) who you may have never spoken to before.    
+The _really cool_ aspect is that users (within a community) can do these things without ever having a previous interaction (for, say Key Exchange) with the other party, as long as both are in the same community. For example, you can have an encrypted call with someone (within the same community) who you may have never spoken to (or exchanged keys with) before.    
