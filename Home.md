@@ -129,14 +129,16 @@ The demo program by default displays lots of DEBUG information, that links out t
 
     #define ES_OUTPUT_DEBUG
 
-from 
+from:
+
     src/utils/log.h
 
-As is indicated in the previous "Directory/ File Layout" section, _community_ and _user_ information is stored in a directory name _storage_. If you want have these files stored in another directory, you should modify:
+As is indicated in the previous [Directory/ File Layout](https://github.com/jim-b/ECCSI-SAKKE/wiki#33-directory-file-layout) section, _community_ and _user_ information is stored in a directory name _storage_. If you want have these files stored in another directory, you should modify:
 
     STORAGE_ROOT 
 
 in 
+
     inc/globals.h
 ***
 # 5. Doxygen
