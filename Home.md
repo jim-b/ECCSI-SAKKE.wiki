@@ -489,3 +489,6 @@ Get a specified user's PVT (Public Validation Token).
         const size_t   user_id_len,
         const uint8_t *community,
         uint8_t       *pvt);
+
+####7. Contact details
+    jim<-AT->mikey-sakke.org
