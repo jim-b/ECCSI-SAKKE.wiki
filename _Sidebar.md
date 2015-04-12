@@ -15,7 +15,7 @@
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. [ECCSI Sign][eccsiSign]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. [ECCSI Verify][eccsiVerify]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [Community Management][communityManagement]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. [ECCSI Validate SSK][eccsiValidateSSK]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
   &nbsp;&nbsp;&nbsp;6.3. [MS Database API][msDatabaseAPI]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management][communityManagement]<br>
@@ -42,6 +42,7 @@
 [eccsiAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api
 [eccsiSign]: https://github.com/jim-b/ECCSI-SAKKE/wiki#611-eccsi-sign
 [eccsiVerify]: https://github.com/jim-b/ECCSI-SAKKE/wiki#612-eccsi-verify
+[eccsiValidateSSK]: https://github.com/jim-b/ECCSI-SAKKE/wiki#613-validate-ssk
 
 [sakkeAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api
 [msDatabaseAPI]: https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api
