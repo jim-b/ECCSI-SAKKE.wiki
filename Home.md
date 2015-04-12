@@ -323,10 +323,10 @@ The number of stored communities.
 ###6.3.2. Community Get Functions
 Retrieve stored Secure Chorus attributes.
 
-[6.3.2.1. Community Get Cert URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6321-community-get-version)<br>
-[6.3.2.2. Community Get KMS URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6322-community-get-cert-uri)<br>
-[6.3.2.3. Community Get Issuer](https://github.com/jim-b/ECCSI-SAKKE/wiki#6323-community-get-kms_uri)<br>
-[6.3.2.4. Community Get Issuers](https://github.com/jim-b/ECCSI-SAKKE/wiki#6324-community-get-issuer)<br>
+[6.3.2.1. Community Get Version](https://github.com/jim-b/ECCSI-SAKKE/wiki#6321-community-get-version)<br>
+[6.3.2.2. Community Get Cert URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6322-community-get-cert-uri)<br>
+[6.3.2.3. Community Get KMS URI](https://github.com/jim-b/ECCSI-SAKKE/wiki#6323-community-get-kms_uri)<br>
+[6.3.2.4. Community Get Issuer](https://github.com/jim-b/ECCSI-SAKKE/wiki#6324-community-get-issuer)<br>
 [6.3.2.5. Community Get Valid From](https://github.com/jim-b/ECCSI-SAKKE/wiki#6325-community-get-valid-from)<br>
 [6.3.2.6. Community Get Valid To](https://github.com/jim-b/ECCSI-SAKKE/wiki#6326-community-get-valid-to)<br>
 [6.3.2.7. Community Get Revoked](https://github.com/jim-b/ECCSI-SAKKE/wiki#6327-community-get-revoked)<br>
