@@ -413,6 +413,12 @@ Get the stored KmsDomainList for the specified community.
         uint8_t       *domain_list);
 
 ###6.3.3. User Management
+* [6.3.3.1. User Add](https://github.com/jim-b/ECCSI-SAKKE/wiki#6331-user-add)<br>
+* [6.3.3.2. User Exists](https://github.com/jim-b/ECCSI-SAKKE/wiki#6332-user-exists)<br>
+* [6.3.3.3. User Delete](https://github.com/jim-b/ECCSI-SAKKE/wiki#6333-user-delete)<br>
+* [6.3.3.4. User Purge](https://github.com/jim-b/ECCSI-SAKKE/wiki#6334-user-purge)<br>
+* [6.3.3.5. User List](https://github.com/jim-b/ECCSI-SAKKE/wiki#6335-user-list)<br>
+* [6.3.3.6. User Count](https://github.com/jim-b/ECCSI-SAKKE/wiki#6336-user-count)<br>
 
 ####6.3.3.1. User Add
 Add a user to the user store. If the user exists already that data entry is deleted first.
@@ -462,6 +468,10 @@ Get the number of stored users.
     uint16_t msdb_userCount();
 
 ###6.3.4. User Get Functions
+* [6.3.4.1. User Get SSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#6341-user-get-ssk)<br>
+* [6.3.4.2. User Get RSK](https://github.com/jim-b/ECCSI-SAKKE/wiki#6342-user-get-rsk)<br>
+* [6.3.4.3. User Get Hash](https://github.com/jim-b/ECCSI-SAKKE/wiki#6343-user-get-hash)<br>
+* [6.3.4.4. User Get PVT](https://github.com/jim-b/ECCSI-SAKKE/wiki#6344-user-get-pvt)<br>
 
 ####6.3.4.1. User Get SSK
 Get a specified user's SSK (Secret Signing Key).
