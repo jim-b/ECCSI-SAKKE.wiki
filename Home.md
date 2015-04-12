@@ -157,7 +157,7 @@ Create SED (Sakke Encapsulated Data) that includes SSV (Shared Secret Value). De
         const uint8_t  *ssv,
         const size_t    ssv_len);
 
-###6.2.2. Extract Shared Secret 
+###6.2.2. Extract SSV 
 Extract SSV (Shared Secret Value) from SED (Sakke Encapsulated Data). Described in Section 6.2.2 of RFC 6508.
 
     uint8_t sakke_extractSharedSecret(
