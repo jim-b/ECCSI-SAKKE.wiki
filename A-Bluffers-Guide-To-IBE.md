@@ -7,14 +7,14 @@ Wouldn't it be cool if you could stop others looking at your communications i.e.
 ***Well, you can't!*** It's a bit more complicated than that, but not much... there are a few _other_ considerations:
 
 1. Firstly, the algorithm (series of steps) used by both parties for the encryption needs some _other_ Key Material to make it secure, otherwise anyone could listen in/ read the texts, just by applying the same mechanism to encrypt/ decrypt (i.e. just pretend to be one of the people in the call).
-2. If you need this extra Key Material _something_ has to be in control of it, manage it and distribute it. Now, if this _something_ is owned or operated by one national or global organization, you (and others who you may communicate with) have to ask yourselves, "Do I trust this organization for __all__ my (possibly sensitive) communications, as they have this key material and together with my Identity and the algorithm, may listen in or see my texts or emails?". 
+2. If you need this extra Key Material _something_ has to be in control of it, manage it and distribute it. Now, if this _something_ is owned or operated by one national or global organization, you (and others who you may communicate with) have to ask yourselves, "Do I trust this organization for __all__ my (possibly sensitive) communications? If they have this key material, together with my Identity and the algorithm, they may listen in or see my texts or emails?". 
 
  So, this introduces the concept of __communities__, each community has it's own extra Key Material that it manages and distributes (via something called a KMS - Key Management System). This extra Key Material is different (Private) for each community. People registered with one community are assumed to have an existing (trust) relationship with it and other members of the community i.e. employees of a company or subscribers to a particular service.
-3. Next, you need some way provide a lifetime to (or mechanism to revoke) Key Material used by a _user_ within a _community_; Devices get lost, people change jobs, people stop using services, devices get (or suspected of being) compromised etc etc.
+3. Next, you need some way provide a lifetime to (or mechanism to revoke/ retire) Key Material used by a _user_ within a _community_; Devices get lost, people change jobs, people stop using services, devices get (or suspected of being) compromised etc etc.
 
  To achieve this Mikey-Sakke includes a date element in the identity (month/ year) after which new Key Material must be acquired.
 
-So, with these consideration in mind, what do we have:
+So, with these considerations in mind, what do we have:
 
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_Communities1.png)
