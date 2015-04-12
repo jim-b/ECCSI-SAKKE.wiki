@@ -117,7 +117,7 @@ Then to make, run the simple make script:
 
 To run the program:
 
-    .es-demo-1
+    ./es-demo-1
 
 ## 4.1. Display options
 ***
