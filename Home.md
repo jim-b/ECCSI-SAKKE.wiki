@@ -164,14 +164,14 @@ Next, open your web browser (on the same machine) and open file:
 # 6. APIs
 There are three groups of data access APIs:
 
-* [ECCSI API](https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api)
- ECCSI functions for Signing/ Verifying
+* [ECCSI API](https://github.com/jim-b/ECCSI-SAKKE/wiki#61-eccsi-api)<br>
+ECCSI functions for Signing/ Verifying
 
-* [SAKKE API](https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api)
- SAKKE functions for Encryption/ Decryption
+* [SAKKE API](https://github.com/jim-b/ECCSI-SAKKE/wiki#62-sakke-api)<br>
+SAKKE functions for Encryption/ Decryption
 
-* [MS Database API](https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api)
- MS Database Functions for storing/ retrieving Mikey-Sakke community and user data.
+* [MS Database API](https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api)<br>
+MS Database Functions for storing/ retrieving Mikey-Sakke community and user data.
 
 ## 6.1. ECCSI API
 
