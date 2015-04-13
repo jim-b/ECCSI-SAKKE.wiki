@@ -22,7 +22,7 @@ The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produc
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_HighLevelSystemView1.png)
 
 ## 1.2. Restrictions on use
-None that I know of; You can use this code for free following the Apache 2.0 License. 
+None that I know of; You can use this code for free following the Apache 2.0 License, including the _kudos clause_ provided by the NOTICE text file.
 
 ## 1.3. Other implementations
 There was an existing PoC (Proof of Concept) implementations which was invaluable to me in developing this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this it was fine work. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
