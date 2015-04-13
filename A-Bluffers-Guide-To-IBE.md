@@ -29,7 +29,7 @@ and, a KMS __securely__ provides Key Material for these date/user/community iden
 
 Now, __with the caveat that you trust the operator of the KMS__, the Mikey Sakke RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and [6509](https://tools.ietf.org/html/rfc6509) describe mechanisms by which users (within a specific community) can:
 
-1. Sign messages, indicated they are the originator of the message.
+1. Sign messages, indicating they are the (genuine) originator of the message.
 2. Verify that a user was the signatory of a message.
 3. Encrypt a message for another (specified) user within the community.
 4. Decrypt a message from another user within the community (if it was encrypted for the decrypting user).
