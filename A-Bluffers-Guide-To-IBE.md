@@ -25,7 +25,7 @@ User Identifiers now have additional __date__ and __community__ elements:
     Identity == Date + Identifier + Community
       where Identifier may be Telephone-Number
 
-and, a KMS provides Key Material for these date/user/community identifiers. A user can exist in more that one community, __but__ the identifier that will be used will change (because the community has changed).
+and, a KMS __securely__ provides Key Material for these date/user/community identifiers. A user can exist in more that one community, __but__ the identifier that will be used will change (because the community has changed).
 
 Now, __with the caveat that you trust the operator of the KMS__, the Mikey Sakke RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and [6509](https://tools.ietf.org/html/rfc6509) describe mechanisms by which users (within a specific community) can:
 
