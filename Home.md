@@ -69,13 +69,13 @@ The __MS DB box__ implements a _Database_ as a simple flat file storage mechanis
 ![](https://raw.githubusercontent.com/wiki/jim-b/ECCSI-SAKKE/images/ES_CodeStructure1.png)
 
 __Personal comment__<br>
-It would be __nice__ if people writing these Applications, _PRNGs_ or _Databases_ gave some consideration to giving these back to the community as _plugins_ e.g. 
+It would be __nice__ if people writing these Applications, _PRNGs_ or _Databases_ gave some consideration to giving something back to the community as _plugins_ e.g. 
 
 - Here's an SQL or LDAP implementation of the ECCSI/ SAKKE _MS DB_ compliant to the ECCSI/SAKKE library MS DB API. <br>
 or,
 - Here's PRNG that conforms to standard __X__ for use with the ECCSI/ SAKKE crypto library.*<br>
 or, 
-- Here's a simple Voice/ EMAIL /SSH _Application_ using the ECCSI/ SAKKE crypto library.<br> 
+- Here's an implementation to handle transmission and receipt of ECCSI/ SAKKE data provided by _this_ project in Mikey (I_Messages as per RFC 6509), or, whatever protocol will be used for other applications, like email etc.<br> 
 
 This would allow people to plug various aspects of a system together as required and maybe lead to faster take up/ adoption and a richer set of inter-operating services based on Mikey-Sakke.
 
