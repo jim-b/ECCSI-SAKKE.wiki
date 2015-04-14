@@ -60,4 +60,5 @@
 [userManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#633-user-management
 [userGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#634-user-get-functions
 
-[contactDetails]: https://github.com/jim-b/ECCSI-SAKKE/wiki#7-contact-details
+[contactDetails]: https://github.com/jim-b/ECCSI-SAKKE/wiki#7-to-do
+[contactDetails]: https://github.com/jim-b/ECCSI-SAKKE/wiki#8-contact-details
