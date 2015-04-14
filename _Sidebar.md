@@ -25,7 +25,8 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][communityGetFunctions]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management][userManagement]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][userGetFunctions]<br>
-&nbsp;7. [Contact details][contactDetails]<br>
+&nbsp;7. [To Do][toDo]<br>
+&nbsp;8. [Contact details][contactDetails]<br>
 
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
@@ -60,5 +61,5 @@
 [userManagement]: https://github.com/jim-b/ECCSI-SAKKE/wiki#633-user-management
 [userGetFunctions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#634-user-get-functions
 
-[contactDetails]: https://github.com/jim-b/ECCSI-SAKKE/wiki#7-to-do
+[toDo]: https://github.com/jim-b/ECCSI-SAKKE/wiki#7-to-do
 [contactDetails]: https://github.com/jim-b/ECCSI-SAKKE/wiki#8-contact-details
