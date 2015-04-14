@@ -12,7 +12,7 @@ This work was a personal project to try and understand how the cryptography, oft
 
 * To only implement ECCSI and SAKKE. As shown in 'High Level System View" (below) my personal view is that there are many potential uses in various technologies and applications, not just for Multimedia where Mikey could be used for peer interaction. Isolating this part (the cryptography) from _Key distribution_ and _Peer interaction_ would allow others to build, not just Secure Multimedia solutions but also other applications using this core Crypto.
 
-  As such, naming this project anything like __Mikey-Sakke-X__ _could_ be considered somewhat of a misnomer as Mikey is about Key Management (distribution) in real time environments. This does __not__ in any way mean you can't take the output of this code and put it into I_Messages, as described in [RFC 6509](https://tools.ietf.org/html/rfc6509), I'm just not limiting you to that implementation (for Peer interaction) by bundling it all together.
+  As such, naming this project anything like __Mikey-Sakke-X__ _could_ be considered somewhat of a misnomer as Mikey is about Session Key (distribution) in real time environments. This does __not__ in any way mean you can't take the output of this code and put it into I_Messages, as described in [RFC 6509](https://tools.ietf.org/html/rfc6509), I'm just not limiting you to that implementation (for Peer interaction) by bundling it all together.
 
   Additionally, this goal set sensible bounds for this project; As an individual I could not possibly hope to implement this Cryptography and a secure media application (possibly on several platforms) and a Key Management mechanism (e.g. KMS) within the timescale available to me whilst I took a break (~2-3 months). 
 
@@ -23,6 +23,8 @@ The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produc
 
 ## 1.2. Restrictions on use
 None that I know of; You can use this code for free following the Apache 2.0 License, including the _kudos clause_ provided by the NOTICE text file.
+
+I'm not of entirely up to speed on licensing issues, if something's wrong or I've stepped on anyone else's toes, let me know and I'll put it right.
 
 ## 1.3. Other implementations
 There was an existing PoC (Proof of Concept) implementations which was invaluable to me in developing this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this it was fine work. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
@@ -58,7 +60,7 @@ Different implementations may have different requirements for the Database techn
 You will find __demo__ code implementing this functionality in the appropriately named __4u2change__ directory.
 ***
 ## 3.2. Software structure
-The diagram below show structure of the ECCSI/ SAKKE Crypto library code constructed using the white boxes. The dark boxes indicate code that application developers would implement themselves, even though example/ demo code exists.
+The diagram below show structure of the ECCSI/ SAKKE Crypto library code constructed using the white boxes. The dark boxes indicate code that application developers would implement themselves, even though example/ demo code is provided.
 
 The __Main box__ is the demo _Application_, this would be rewritten for whatever application is being implemented, it may (as an example) include additional code for creating/ sending and receiving/ handling, Mikey messages for Secure Multimedia session. 
 
@@ -97,7 +99,7 @@ Then to make, run the simple make script:
     ./make
 
 
-In order to run the demo program you will need to make the libraries location accessible. The easiest way to do this on linux systems is to add the libraries location to LD_LIBRART_PATH as follows:
+In order to run the demo program you will need to make the libraries location accessible. The easiest way to do this on linux systems is to add the libraries location to LD_LIBRARY_PATH as follows:
 
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:./lib
 
@@ -106,13 +108,15 @@ To run the program:
     ./es-demo-1
 
 ## 4.1. Display options
-The demo program by default displays lots of DEBUG information, that links out to the relevant RFCs. If you want to turn this debug off you should comment out the following line:
+The demo program by default displays lots of DEBUG information, that links out to the relevant RFCs. If you want to turn this debug off, you should comment out the following line:
 
     #define ES_OUTPUT_DEBUG
 
 from:
 
     src/utils/log.h
+
+Then rebuild.
 
 As is indicated in the previous [Directory/ File Layout](https://github.com/jim-b/ECCSI-SAKKE/wiki#33-directory-file-layout) section, _community_ and _user_ information is stored in a directory name _storage_. If you want to have these files stored in another directory, you should modify:
 
@@ -121,6 +125,9 @@ As is indicated in the previous [Directory/ File Layout](https://github.com/jim-
 in 
 
     inc/globals.h
+
+Then rebuild.
+
 ***
 # 5. Doxygen
 There is some limited doxygen documentation in the project. To access this you need to install doxygen.
@@ -156,7 +163,7 @@ ECCSI functions for Signing/ Verifying
 SAKKE functions for Encryption/ Decryption
 
 * [MS Database API](https://github.com/jim-b/ECCSI-SAKKE/wiki#63-ms-database-api)<br>
-MS Database Functions for storing/ retrieving Mikey-Sakke community and user data.
+MS Database Functions for storing/ retrieving Mikey-Sakke, community and user data.
 
 ## 6.1. ECCSI API
 
@@ -494,5 +501,13 @@ Get a specified user's PVT (Public Validation Token).
         const uint8_t *community,
         uint8_t       *pvt);
 
-####7. Contact details
+####7. To do
+Pretty much there I think.
+* Peer review and testing please, anyone?
+* There's some magic numbers to quash.
+* There's still some return values to check.
+* Add ec-demo-2 a demonstration not using RFC values and with Alice and Bob with different ID's. I know this works, as I've tested it I just haven't checked in the code yet.
+* Presently writing the Key Mat generator (as _might_ exist in a __KMS__), so that users can generate their own Key Mat for new _Communities_ and _Users_.    
+
+####8. Contact details
     jim<-AT->mikey-sakke.org
