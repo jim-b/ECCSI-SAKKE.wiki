@@ -1,6 +1,6 @@
 # Contents
 ***
-&nbsp;1. [Overview][overview]<br>
+&nbsp;1. [Project overview][overview]<br>
   &nbsp;&nbsp;&nbsp;1.1. [High Level System View][highLevelSystemView]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.3. [Other Implementations][otherImplementations]<br>
