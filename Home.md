@@ -16,6 +16,8 @@ This work was a personal project to try and understand how the cryptography, oft
 
   Additionally, this goal set sensible bounds for this project; As an individual I could not possibly hope to implement this Cryptography and a secure media application (possibly on several platforms) and a Key Management mechanism (e.g. KMS) within the timescale available to me whilst I took a break (~2-3 months). 
 
+__NOTE!__ To generate Mikey-Sakke Key Material you can refer to another of my projects [KMS](https://github.com/jim-b/KMS).
+
 ##1.1. High Level System View
 The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produced _might_ be used in multiple applications. It expresses a personal opinion, I do not know for sure that any further uses, other than Secure Multimedia, have been, or are being, considered.
 
@@ -58,6 +60,7 @@ As you can see in the Software Structure section [below](https://github.com/jim-
 Different implementations may have different requirements for the Database technologies to be used (e.g. SQL, LDAP etc). Additionally, key material distribution is (currently) presumed to come from a KMS, but this is __not set in stone__ and _may_ not be suitable for some future uses. There could be a variety of mechanisms e.g. NFC, SD card, Yubikey or some other secure key storage mechanism. Implementing these storage mechanisms in line with a clear API (such as that provided) would mean no changes are required to the ECCSI/SAKKE core code, it remains untouched, and works independently of the back end storage mechanism implemented.
 
 You will find __demo__ code implementing this functionality in the appropriately named __4u2change__ directory.
+
 ***
 ## 3.2. Software structure
 The diagram below show structure of the ECCSI/ SAKKE Crypto library code constructed using the white boxes. The dark boxes indicate code that application developers would implement themselves, even though example/ demo code is provided.
@@ -507,8 +510,8 @@ Pretty much there I think.
 * Peer review and testing please, anyone?
 * There's some magic numbers to quash.
 * There's still a few return values to check.
-* Add ec-demo-2 a demonstration not using RFC values and with Alice and Bob using different ID's. I know this works, as I've tested it. I just haven't checked in the code yet.
-* Presently writing the Key Mat generator (as _might_ exist in a __KMS__), so that users can generate their own Key Mat for new _Communities_ and _Users_ and use it in this code.    
+* Add ec-demo-2 a demonstration not using RFC values and with Alice and Bob using different ID's. I know this works, as I've tested it. I just haven't checked in the code yet... __DONE!__
+* Presently writing the Key Mat generator (as _might_ exist in a __KMS__), so that users can generate their own Key Mat for new _Communities_ and _Users_ and use it in this code... __DONE!__
 
 ***
 #8. Contact details
