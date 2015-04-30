@@ -16,7 +16,7 @@ This work was a personal project to try and understand how the cryptography, oft
 
   Additionally, this goal set sensible bounds for this project; As an individual I could not possibly hope to implement this Cryptography and a secure media application (possibly on several platforms) and a Key Management mechanism (e.g. KMS) within the timescale available to me whilst I took a break (~2-3 months). 
 
-__NOTE!__ To generate Mikey-Sakke Key Material you can refer to another of my projects [KMS](https://github.com/jim-b/KMS).
+__NOTE!__ To generate Mikey-Sakke Key Material please refer to my other project [KMS](https://github.com/jim-b/KMS).
 
 ##1.1. High Level System View
 The diagram below shows how the ECCSI/ SAKKE Crypto library that has been produced _might_ be used in multiple applications. It expresses a personal opinion, I do not know for sure that any further uses, other than Secure Multimedia, have been, or are being, considered.
