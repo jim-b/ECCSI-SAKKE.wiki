@@ -515,4 +515,4 @@ Pretty much there I think.
 
 ***
 #8. Contact details
-    jim<-AT->mikey-sakke.org
+    Through github
